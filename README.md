@@ -34,4 +34,3 @@
 - [وضعیت پیاده‌سازی و آزمون‌ها](docs/FEATURE_STATUS.md)
 - [آیکن و طراحی رابط](docs/UI_DESIGN_SYSTEM.md)
 - [طرح محصول](docs/PROJECT_BLUEPRINT.md) · [وابستگی قابلیت‌ها](docs/FEATURE_DEPENDENCIES.md) · [تاریخچهٔ تغییرات](docs/CHANGELOG_AI.md)
-

@@ -1,0 +1,6577 @@
+[
+  {
+    "id": "rice",
+    "name": "برنج سفید پخته",
+    "aliases": [
+      "برنج پخته",
+      "کته",
+      "چلو"
+    ],
+    "nutrition": [
+      130,
+      2.69,
+      28.17,
+      0.28
+    ],
+    "units": {
+      "پیمانه": 158
+    },
+    "tags": [
+      "main"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "برنج سفید پخته",
+    "source": "USDA SR Legacy · 168878",
+    "sourceDescription": "Rice, white, long-grain, regular, enriched, cooked"
+  },
+  {
+    "id": "flatbread",
+    "name": "نان تخت سبوس‌دار",
+    "aliases": [
+      "نان پیتا",
+      "نان تخت"
+    ],
+    "nutrition": [
+      262,
+      9.8,
+      55.89,
+      1.71
+    ],
+    "units": {},
+    "tags": [
+      "breakfast"
+    ],
+    "allergens": [
+      "wheat"
+    ],
+    "known": true,
+    "ingredients": "نان تخت سبوس‌دار",
+    "source": "USDA SR Legacy · 174916",
+    "sourceDescription": "Bread, pita, whole-wheat"
+  },
+  {
+    "id": "toast",
+    "name": "نان گندم کامل",
+    "aliases": [
+      "نان تست سبوس‌دار",
+      "نان تست"
+    ],
+    "nutrition": [
+      252,
+      12.45,
+      42.71,
+      3.5
+    ],
+    "units": {
+      "برش": 32
+    },
+    "tags": [
+      "breakfast"
+    ],
+    "allergens": [
+      "wheat"
+    ],
+    "known": true,
+    "ingredients": "نان گندم کامل",
+    "source": "USDA SR Legacy · 172688",
+    "sourceDescription": "Bread, whole-wheat, commercially prepared"
+  },
+  {
+    "id": "bulgur",
+    "name": "بلغور گندم پخته",
+    "aliases": [
+      "بلغور پخته"
+    ],
+    "nutrition": [
+      83,
+      3.08,
+      18.58,
+      0.24
+    ],
+    "units": {
+      "پیمانه": 182,
+      "قاشق غذاخوری": 8.4
+    },
+    "tags": [
+      "main"
+    ],
+    "allergens": [
+      "wheat"
+    ],
+    "known": true,
+    "ingredients": "بلغور گندم پخته",
+    "source": "USDA SR Legacy · 170287",
+    "sourceDescription": "Bulgur, cooked"
+  },
+  {
+    "id": "lentil",
+    "name": "عدس پخته",
+    "aliases": [
+      "عدس آب‌پز"
+    ],
+    "nutrition": [
+      116,
+      9.02,
+      20.13,
+      0.38
+    ],
+    "units": {
+      "پیمانه": 198,
+      "قاشق غذاخوری": 12.3
+    },
+    "tags": [
+      "main"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "عدس پخته",
+    "source": "USDA SR Legacy · 172421",
+    "sourceDescription": "Lentils, mature seeds, cooked, boiled, without salt"
+  },
+  {
+    "id": "chickpea",
+    "name": "نخود پخته",
+    "aliases": [
+      "نخود آب‌پز"
+    ],
+    "nutrition": [
+      164,
+      8.86,
+      27.42,
+      2.59
+    ],
+    "units": {
+      "پیمانه": 164
+    },
+    "tags": [
+      "main"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "نخود پخته",
+    "source": "USDA SR Legacy · 173757",
+    "sourceDescription": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt"
+  },
+  {
+    "id": "kidney",
+    "name": "لوبیا قرمز پخته",
+    "aliases": [
+      "لوبیا قرمز"
+    ],
+    "nutrition": [
+      127,
+      8.67,
+      22.8,
+      0.5
+    ],
+    "units": {
+      "پیمانه": 177,
+      "قاشق غذاخوری": 11
+    },
+    "tags": [
+      "main"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "لوبیا قرمز پخته",
+    "source": "USDA SR Legacy · 175194",
+    "sourceDescription": "Beans, kidney, red, mature seeds, cooked, boiled, without salt"
+  },
+  {
+    "id": "whitebean",
+    "name": "لوبیا سفید پخته",
+    "aliases": [
+      "لوبیا سفید"
+    ],
+    "nutrition": [
+      139,
+      9.73,
+      25.09,
+      0.35
+    ],
+    "units": {
+      "پیمانه": 179,
+      "قاشق غذاخوری": 11.2
+    },
+    "tags": [
+      "main"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "لوبیا سفید پخته",
+    "source": "USDA SR Legacy · 175203",
+    "sourceDescription": "Beans, white, mature seeds, cooked, boiled, without salt"
+  },
+  {
+    "id": "egg",
+    "name": "تخم‌مرغ آب‌پز",
+    "aliases": [
+      "تخم مرغ آبپز",
+      "تخم مرغ پخته"
+    ],
+    "nutrition": [
+      155,
+      12.58,
+      1.12,
+      10.61
+    ],
+    "units": {
+      "قاشق غذاخوری": 8.5,
+      "عدد": 50
+    },
+    "tags": [
+      "breakfast",
+      "snack"
+    ],
+    "allergens": [
+      "egg"
+    ],
+    "known": true,
+    "ingredients": "تخم‌مرغ آب‌پز",
+    "source": "USDA SR Legacy · 173424",
+    "sourceDescription": "Egg, whole, cooked, hard-boiled"
+  },
+  {
+    "id": "yogurt",
+    "name": "ماست ساده پرچرب",
+    "aliases": [
+      "ماست ساده",
+      "ماست"
+    ],
+    "nutrition": [
+      61,
+      3.47,
+      4.66,
+      3.25
+    ],
+    "units": {},
+    "tags": [
+      "breakfast",
+      "snack"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "known": true,
+    "ingredients": "ماست ساده پرچرب",
+    "source": "USDA SR Legacy · 171284",
+    "sourceDescription": "Yogurt, plain, whole milk"
+  },
+  {
+    "id": "feta",
+    "name": "پنیر فتا",
+    "aliases": [
+      "پنیر سفید",
+      "فتا"
+    ],
+    "nutrition": [
+      265,
+      14.21,
+      3.88,
+      21.49
+    ],
+    "units": {},
+    "tags": [
+      "breakfast"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "known": true,
+    "ingredients": "پنیر فتا",
+    "source": "USDA SR Legacy · 173420",
+    "sourceDescription": "Cheese, feta"
+  },
+  {
+    "id": "milk",
+    "name": "شیر کامل",
+    "aliases": [
+      "شیر پرچرب",
+      "شیر"
+    ],
+    "nutrition": [
+      61,
+      3.15,
+      4.78,
+      3.27
+    ],
+    "units": {
+      "پیمانه": 244,
+      "قاشق غذاخوری": 15
+    },
+    "tags": [
+      "breakfast",
+      "snack"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "known": true,
+    "ingredients": "شیر کامل",
+    "source": "USDA SR Legacy · 172217",
+    "sourceDescription": "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D"
+  },
+  {
+    "id": "chicken",
+    "name": "سینهٔ مرغ برشته",
+    "aliases": [
+      "سینه مرغ",
+      "مرغ پخته"
+    ],
+    "nutrition": [
+      165,
+      31.02,
+      0,
+      3.57
+    ],
+    "units": {},
+    "tags": [
+      "main"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "سینهٔ مرغ برشته",
+    "source": "USDA SR Legacy · 171477",
+    "sourceDescription": "Chicken, broilers or fryers, breast, meat only, cooked, roasted"
+  },
+  {
+    "id": "beef",
+    "name": "گوشت چرخ‌کردهٔ گاو پخته",
+    "aliases": [
+      "گوشت چرخ کرده",
+      "گوشت پخته"
+    ],
+    "nutrition": [
+      230,
+      28.45,
+      0,
+      12.04
+    ],
+    "units": {},
+    "tags": [
+      "main"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "گوشت چرخ‌کردهٔ گاو پخته",
+    "source": "USDA SR Legacy · 171794",
+    "sourceDescription": "Beef, ground, 90% lean meat / 10% fat, crumbles, cooked, pan-browned"
+  },
+  {
+    "id": "tuna",
+    "name": "تن ماهی آبکش‌شده",
+    "aliases": [
+      "تن ماهی در آب"
+    ],
+    "nutrition": [
+      116,
+      25.51,
+      0,
+      0.82
+    ],
+    "units": {},
+    "tags": [
+      "main"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "known": true,
+    "ingredients": "تن ماهی آبکش‌شده",
+    "source": "USDA SR Legacy · 171986",
+    "sourceDescription": "Fish, tuna, light, canned in water, without salt, drained solids"
+  },
+  {
+    "id": "potato",
+    "name": "سیب‌زمینی آب‌پز",
+    "aliases": [
+      "سیب زمینی پخته",
+      "سیب زمینی آب پز"
+    ],
+    "nutrition": [
+      87,
+      1.87,
+      20.13,
+      0.1
+    ],
+    "units": {},
+    "tags": [
+      "main"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "سیب‌زمینی آب‌پز",
+    "source": "USDA SR Legacy · 170438",
+    "sourceDescription": "Potatoes, boiled, cooked in skin, flesh, without salt"
+  },
+  {
+    "id": "tomato",
+    "name": "گوجه‌فرنگی خام",
+    "aliases": [
+      "گوجه",
+      "گوجه فرنگی"
+    ],
+    "nutrition": [
+      18,
+      0.88,
+      3.89,
+      0.2
+    ],
+    "units": {},
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "گوجه‌فرنگی خام",
+    "source": "USDA SR Legacy · 170457",
+    "sourceDescription": "Tomatoes, red, ripe, raw, year round average"
+  },
+  {
+    "id": "cucumber",
+    "name": "خیار با پوست",
+    "aliases": [
+      "خیار خام",
+      "خیار"
+    ],
+    "nutrition": [
+      15,
+      0.65,
+      3.63,
+      0.11
+    ],
+    "units": {},
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "خیار با پوست",
+    "source": "USDA SR Legacy · 168409",
+    "sourceDescription": "Cucumber, with peel, raw"
+  },
+  {
+    "id": "onion",
+    "name": "پیاز خام",
+    "aliases": [
+      "پیاز"
+    ],
+    "nutrition": [
+      40,
+      1.1,
+      9.34,
+      0.1
+    ],
+    "units": {
+      "عدد": 150
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "پیاز خام",
+    "source": "USDA SR Legacy · 170000",
+    "sourceDescription": "Onions, raw"
+  },
+  {
+    "id": "eggplant",
+    "name": "بادمجان آب‌پز",
+    "aliases": [
+      "بادمجان پخته"
+    ],
+    "nutrition": [
+      35,
+      0.83,
+      8.73,
+      0.23
+    ],
+    "units": {},
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "بادمجان آب‌پز",
+    "source": "USDA SR Legacy · 169229",
+    "sourceDescription": "Eggplant, cooked, boiled, drained, without salt"
+  },
+  {
+    "id": "spinach",
+    "name": "اسفناج پخته",
+    "aliases": [
+      "اسفناج"
+    ],
+    "nutrition": [
+      23,
+      2.97,
+      3.75,
+      0.26
+    ],
+    "units": {
+      "پیمانه": 180
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "اسفناج پخته",
+    "source": "USDA SR Legacy · 168463",
+    "sourceDescription": "Spinach, cooked, boiled, drained, without salt"
+  },
+  {
+    "id": "parsley",
+    "name": "جعفری تازه",
+    "aliases": [
+      "جعفری"
+    ],
+    "nutrition": [
+      36,
+      2.97,
+      6.33,
+      0.79
+    ],
+    "units": {
+      "قاشق غذاخوری": 3.8
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "جعفری تازه",
+    "source": "USDA SR Legacy · 170416",
+    "sourceDescription": "Parsley, fresh"
+  },
+  {
+    "id": "coriander",
+    "name": "گشنیز تازه",
+    "aliases": [
+      "گشنیز"
+    ],
+    "nutrition": [
+      23,
+      2.13,
+      3.67,
+      0.52
+    ],
+    "units": {},
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "گشنیز تازه",
+    "source": "USDA SR Legacy · 169997",
+    "sourceDescription": "Coriander (cilantro) leaves, raw"
+  },
+  {
+    "id": "dill",
+    "name": "شوید تازه",
+    "aliases": [
+      "شوید"
+    ],
+    "nutrition": [
+      43,
+      3.46,
+      7.02,
+      1.12
+    ],
+    "units": {},
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "شوید تازه",
+    "source": "USDA SR Legacy · 172233",
+    "sourceDescription": "Dill weed, fresh"
+  },
+  {
+    "id": "leek",
+    "name": "تره‌فرنگی پخته",
+    "aliases": [
+      "تره فرنگی"
+    ],
+    "nutrition": [
+      31,
+      0.81,
+      7.62,
+      0.2
+    ],
+    "units": {},
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "تره‌فرنگی پخته",
+    "source": "USDA SR Legacy · 168426",
+    "sourceDescription": "Leeks, (bulb and lower leaf-portion), cooked, boiled, drained, without salt"
+  },
+  {
+    "id": "carrot",
+    "name": "هویج پخته",
+    "aliases": [
+      "هویج"
+    ],
+    "nutrition": [
+      35,
+      0.76,
+      8.22,
+      0.18
+    ],
+    "units": {
+      "قاشق غذاخوری": 9.7
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "هویج پخته",
+    "source": "USDA SR Legacy · 170394",
+    "sourceDescription": "Carrots, cooked, boiled, drained, without salt"
+  },
+  {
+    "id": "zucchini",
+    "name": "کدوی سبز پخته",
+    "aliases": [
+      "کدو سبز",
+      "کدو"
+    ],
+    "nutrition": [
+      15,
+      1.14,
+      2.69,
+      0.36
+    ],
+    "units": {},
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "کدوی سبز پخته",
+    "source": "USDA SR Legacy · 169292",
+    "sourceDescription": "Squash, summer, zucchini, includes skin, cooked, boiled, drained, without salt"
+  },
+  {
+    "id": "lemon",
+    "name": "آب لیموی تازه",
+    "aliases": [
+      "آب لیمو",
+      "آبلیمو"
+    ],
+    "nutrition": [
+      22,
+      0.35,
+      6.9,
+      0.24
+    ],
+    "units": {
+      "پیمانه": 244
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "آب لیموی تازه",
+    "source": "USDA SR Legacy · 167747",
+    "sourceDescription": "Lemon juice, raw"
+  },
+  {
+    "id": "oliveoil",
+    "name": "روغن زیتون",
+    "aliases": [
+      "روغن"
+    ],
+    "nutrition": [
+      884,
+      0,
+      0,
+      100
+    ],
+    "units": {
+      "قاشق غذاخوری": 13.5,
+      "پیمانه": 216
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "روغن زیتون",
+    "source": "USDA SR Legacy · 171413",
+    "sourceDescription": "Oil, olive, salad or cooking"
+  },
+  {
+    "id": "apple",
+    "name": "سیب با پوست",
+    "aliases": [
+      "سیب",
+      "سیب خام"
+    ],
+    "nutrition": [
+      52,
+      0.26,
+      13.81,
+      0.17
+    ],
+    "units": {
+      "عدد": 223
+    },
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "سیب با پوست",
+    "source": "USDA SR Legacy · 171688",
+    "sourceDescription": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)"
+  },
+  {
+    "id": "banana",
+    "name": "موز خام",
+    "aliases": [
+      "موز"
+    ],
+    "nutrition": [
+      89,
+      1.09,
+      22.84,
+      0.33
+    ],
+    "units": {
+      "عدد": 118
+    },
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "موز خام",
+    "source": "USDA SR Legacy · 173944",
+    "sourceDescription": "Bananas, raw"
+  },
+  {
+    "id": "date",
+    "name": "خرمای دگلت نور",
+    "aliases": [
+      "خرما",
+      "خرمای خشک"
+    ],
+    "nutrition": [
+      282,
+      2.45,
+      75.03,
+      0.39
+    ],
+    "units": {},
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "خرمای دگلت نور",
+    "source": "USDA SR Legacy · 171726",
+    "sourceDescription": "Dates, deglet noor"
+  },
+  {
+    "id": "walnut",
+    "name": "گردو",
+    "aliases": [
+      "مغز گردو"
+    ],
+    "nutrition": [
+      654,
+      15.23,
+      13.71,
+      65.21
+    ],
+    "units": {},
+    "tags": [
+      "snack"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "known": true,
+    "ingredients": "گردو",
+    "source": "USDA SR Legacy · 170187",
+    "sourceDescription": "Nuts, walnuts, english"
+  },
+  {
+    "id": "almond",
+    "name": "بادام",
+    "aliases": [
+      "مغز بادام"
+    ],
+    "nutrition": [
+      579,
+      21.15,
+      21.55,
+      49.93
+    ],
+    "units": {},
+    "tags": [
+      "snack"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "known": true,
+    "ingredients": "بادام",
+    "source": "USDA SR Legacy · 170567",
+    "sourceDescription": "Nuts, almonds"
+  },
+  {
+    "id": "orange",
+    "name": "پرتقال",
+    "aliases": [
+      "پرتقال خام"
+    ],
+    "nutrition": [
+      47,
+      0.94,
+      11.75,
+      0.12
+    ],
+    "units": {
+      "عدد": 184
+    },
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "پرتقال",
+    "source": "USDA SR Legacy · 169097",
+    "sourceDescription": "Oranges, raw, all commercial varieties"
+  },
+  {
+    "id": "pomegranate",
+    "name": "دانهٔ انار",
+    "aliases": [
+      "انار"
+    ],
+    "nutrition": [
+      83,
+      1.67,
+      18.7,
+      1.17
+    ],
+    "units": {},
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "دانهٔ انار",
+    "source": "USDA SR Legacy · 169134",
+    "sourceDescription": "Pomegranates, raw"
+  },
+  {
+    "id": "grape",
+    "name": "انگور",
+    "aliases": [
+      "انگور خام"
+    ],
+    "nutrition": [
+      69,
+      0.72,
+      18.1,
+      0.16
+    ],
+    "units": {
+      "پیمانه": 151
+    },
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "انگور",
+    "source": "USDA SR Legacy · 174683",
+    "sourceDescription": "Grapes, red or green (European type, such as Thompson seedless), raw"
+  },
+  {
+    "id": "oat",
+    "name": "جو دوسر خشک",
+    "aliases": [
+      "جوی دوسر"
+    ],
+    "nutrition": [
+      389,
+      16.89,
+      66.27,
+      6.9
+    ],
+    "units": {
+      "پیمانه": 156
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "جو دوسر خشک",
+    "source": "USDA SR Legacy · 169705",
+    "sourceDescription": "Oats (Includes foods for USDA's Food Distribution Program)"
+  },
+  {
+    "id": "barley",
+    "name": "جو پوست‌کندهٔ پخته",
+    "aliases": [
+      "جو پخته"
+    ],
+    "nutrition": [
+      123,
+      2.26,
+      28.22,
+      0.44
+    ],
+    "units": {
+      "پیمانه": 157
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "جو پوست‌کندهٔ پخته",
+    "source": "USDA SR Legacy · 170285",
+    "sourceDescription": "Barley, pearled, cooked"
+  },
+  {
+    "id": "pasta",
+    "name": "رشتهٔ گندمی پخته",
+    "aliases": [
+      "پاستا پخته",
+      "ماکارونی پخته"
+    ],
+    "nutrition": [
+      158,
+      5.8,
+      30.86,
+      0.93
+    ],
+    "units": {},
+    "tags": [
+      "main"
+    ],
+    "allergens": [
+      "wheat"
+    ],
+    "known": true,
+    "ingredients": "رشتهٔ گندمی پخته",
+    "source": "USDA SR Legacy · 168928",
+    "sourceDescription": "Pasta, cooked, unenriched, without added salt"
+  },
+  {
+    "id": "greenbean",
+    "name": "لوبیاسبز پخته",
+    "aliases": [
+      "لوبیا سبز"
+    ],
+    "nutrition": [
+      35,
+      1.89,
+      7.88,
+      0.28
+    ],
+    "units": {
+      "پیمانه": 125
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "لوبیاسبز پخته",
+    "source": "USDA SR Legacy · 169141",
+    "sourceDescription": "Beans, snap, green, cooked, boiled, drained, without salt"
+  },
+  {
+    "id": "honey",
+    "name": "عسل",
+    "aliases": [
+      "عسل طبیعی"
+    ],
+    "nutrition": [
+      304,
+      0.3,
+      82.4,
+      0
+    ],
+    "units": {
+      "پیمانه": 339,
+      "قاشق غذاخوری": 21
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "عسل",
+    "source": "USDA SR Legacy · 169640",
+    "sourceDescription": "Honey"
+  },
+  {
+    "id": "sesame",
+    "name": "کنجد خشک",
+    "aliases": [
+      "دانه کنجد"
+    ],
+    "nutrition": [
+      573,
+      17.73,
+      23.45,
+      49.67
+    ],
+    "units": {
+      "پیمانه": 144,
+      "قاشق غذاخوری": 9
+    },
+    "tags": [],
+    "allergens": [
+      "sesame"
+    ],
+    "known": true,
+    "ingredients": "کنجد خشک",
+    "source": "USDA SR Legacy · 170150",
+    "sourceDescription": "Seeds, sesame seeds, whole, dried"
+  },
+  {
+    "id": "pistachio",
+    "name": "پسته خام",
+    "aliases": [
+      "مغز پسته"
+    ],
+    "nutrition": [
+      560,
+      20.16,
+      27.17,
+      45.32
+    ],
+    "units": {
+      "پیمانه": 123
+    },
+    "tags": [
+      "snack"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "known": true,
+    "ingredients": "پسته خام",
+    "source": "USDA SR Legacy · 170184",
+    "sourceDescription": "Nuts, pistachio nuts, raw"
+  },
+  {
+    "id": "lamb",
+    "name": "گوشت برهٔ برشته",
+    "aliases": [
+      "گوشت بره پخته",
+      "گوشت گوسفندی پخته"
+    ],
+    "nutrition": [
+      191,
+      28.3,
+      0,
+      7.74
+    ],
+    "units": {},
+    "tags": [
+      "main"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "گوشت برهٔ برشته",
+    "source": "USDA SR Legacy · 174314",
+    "sourceDescription": "Lamb, leg, whole (shank and sirloin), separable lean only, trimmed to 1/4\" fat, choice, cooked, roasted"
+  },
+  {
+    "id": "trout",
+    "name": "قزل‌آلا پخته",
+    "aliases": [
+      "ماهی قزل آلا"
+    ],
+    "nutrition": [
+      168,
+      23.8,
+      0,
+      7.38
+    ],
+    "units": {},
+    "tags": [
+      "main"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "known": true,
+    "ingredients": "قزل‌آلا پخته",
+    "source": "USDA SR Legacy · 173718",
+    "sourceDescription": "Fish, trout, rainbow, farmed, cooked, dry heat"
+  },
+  {
+    "id": "mint",
+    "name": "نعناع تازه",
+    "aliases": [
+      "نعنا"
+    ],
+    "nutrition": [
+      44,
+      3.29,
+      8.41,
+      0.73
+    ],
+    "units": {},
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "نعناع تازه",
+    "source": "USDA SR Legacy · 173475",
+    "sourceDescription": "Spearmint, fresh"
+  },
+  {
+    "id": "tomatopaste",
+    "name": "رب گوجه‌فرنگی",
+    "aliases": [
+      "رب گوجه"
+    ],
+    "nutrition": [
+      82,
+      4.32,
+      18.91,
+      0.47
+    ],
+    "units": {
+      "پیمانه": 262,
+      "قاشق غذاخوری": 16
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "رب گوجه‌فرنگی",
+    "source": "USDA SR Legacy · 170459",
+    "sourceDescription": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)"
+  },
+  {
+    "id": "brownrice",
+    "name": "برنج قهوه‌ای پخته",
+    "aliases": [
+      "برنج قهوه ای",
+      "کته قهوه ای"
+    ],
+    "nutrition": [
+      123,
+      2.74,
+      25.58,
+      0.97
+    ],
+    "units": {
+      "پیمانه": 202
+    },
+    "tags": [
+      "main"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "برنج قهوه‌ای پخته",
+    "source": "USDA SR Legacy · 169704",
+    "sourceDescription": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)"
+  },
+  {
+    "id": "shortrice",
+    "name": "برنج دانه‌کوتاه پخته",
+    "aliases": [
+      "برنج گرد پخته",
+      "برنج نیم دانه پخته"
+    ],
+    "nutrition": [
+      130,
+      2.36,
+      28.73,
+      0.19
+    ],
+    "units": {
+      "پیمانه": 205
+    },
+    "tags": [
+      "main"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "برنج دانه‌کوتاه پخته",
+    "source": "USDA SR Legacy · 168932",
+    "sourceDescription": "Rice, white, short-grain, cooked, unenriched"
+  },
+  {
+    "id": "pintobean",
+    "name": "لوبیا چیتی پخته",
+    "aliases": [
+      "لوبیا چیتی"
+    ],
+    "nutrition": [
+      143,
+      9.01,
+      26.22,
+      0.65
+    ],
+    "units": {
+      "پیمانه": 171,
+      "قاشق غذاخوری": 10.6
+    },
+    "tags": [
+      "main"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "لوبیا چیتی پخته",
+    "source": "USDA SR Legacy · 175200",
+    "sourceDescription": "Beans, pinto, mature seeds, cooked, boiled, without salt"
+  },
+  {
+    "id": "splitpea",
+    "name": "لپهٔ پخته",
+    "aliases": [
+      "لپه",
+      "لپه پخته"
+    ],
+    "nutrition": [
+      118,
+      8.34,
+      21.1,
+      0.39
+    ],
+    "units": {
+      "پیمانه": 196,
+      "قاشق غذاخوری": 12.2
+    },
+    "tags": [
+      "main"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "لپهٔ پخته",
+    "source": "USDA SR Legacy · 172429",
+    "sourceDescription": "Peas, split, mature seeds, cooked, boiled, without salt"
+  },
+  {
+    "id": "greenpea",
+    "name": "نخودفرنگی پخته",
+    "aliases": [
+      "نخود فرنگی"
+    ],
+    "nutrition": [
+      84,
+      5.36,
+      15.63,
+      0.22
+    ],
+    "units": {
+      "پیمانه": 160
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "نخودفرنگی پخته",
+    "source": "USDA SR Legacy · 170420",
+    "sourceDescription": "Peas, green, cooked, boiled, drained, without salt"
+  },
+  {
+    "id": "apricot",
+    "name": "زردآلو",
+    "aliases": [
+      "زرد آلو"
+    ],
+    "nutrition": [
+      48,
+      1.4,
+      11.12,
+      0.39
+    ],
+    "units": {},
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "زردآلو",
+    "source": "USDA SR Legacy · 171697",
+    "sourceDescription": "Apricots, raw"
+  },
+  {
+    "id": "driedapricot",
+    "name": "برگهٔ زردآلو",
+    "aliases": [
+      "قیسی",
+      "زردآلو خشک"
+    ],
+    "nutrition": [
+      241,
+      3.39,
+      62.64,
+      0.51
+    ],
+    "units": {},
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "برگهٔ زردآلو",
+    "source": "USDA SR Legacy · 173941",
+    "sourceDescription": "Apricots, dried, sulfured, uncooked"
+  },
+  {
+    "id": "peach",
+    "name": "هلوی زرد",
+    "aliases": [
+      "هلو"
+    ],
+    "nutrition": [
+      39,
+      0.91,
+      9.54,
+      0.25
+    ],
+    "units": {
+      "عدد": 150
+    },
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "هلوی زرد",
+    "source": "USDA SR Legacy · 169928",
+    "sourceDescription": "Peaches, yellow, raw"
+  },
+  {
+    "id": "pear",
+    "name": "گلابی",
+    "aliases": [
+      "گلابی خام"
+    ],
+    "nutrition": [
+      57,
+      0.36,
+      15.23,
+      0.14
+    ],
+    "units": {
+      "عدد": 178
+    },
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "گلابی",
+    "source": "USDA SR Legacy · 169118",
+    "sourceDescription": "Pears, raw"
+  },
+  {
+    "id": "fig",
+    "name": "انجیر تازه",
+    "aliases": [
+      "انجیر تر",
+      "انجیر"
+    ],
+    "nutrition": [
+      74,
+      0.75,
+      19.18,
+      0.3
+    ],
+    "units": {
+      "عدد": 64
+    },
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "انجیر تازه",
+    "source": "USDA SR Legacy · 173021",
+    "sourceDescription": "Figs, raw"
+  },
+  {
+    "id": "driedfig",
+    "name": "انجیر خشک",
+    "aliases": [
+      "انجیر خشک شده"
+    ],
+    "nutrition": [
+      249,
+      3.3,
+      63.87,
+      0.93
+    ],
+    "units": {
+      "پیمانه": 149
+    },
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "انجیر خشک",
+    "source": "USDA SR Legacy · 174665",
+    "sourceDescription": "Figs, dried, uncooked"
+  },
+  {
+    "id": "watermelon",
+    "name": "هندوانه",
+    "aliases": [
+      "هندوانه تازه"
+    ],
+    "nutrition": [
+      30,
+      0.61,
+      7.55,
+      0.15
+    ],
+    "units": {},
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "هندوانه",
+    "source": "USDA SR Legacy · 167765",
+    "sourceDescription": "Watermelon, raw"
+  },
+  {
+    "id": "cantaloupe",
+    "name": "طالبی",
+    "aliases": [
+      "طالبی تازه"
+    ],
+    "nutrition": [
+      34,
+      0.84,
+      8.16,
+      0.19
+    ],
+    "units": {},
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "طالبی",
+    "source": "USDA SR Legacy · 169092",
+    "sourceDescription": "Melons, cantaloupe, raw"
+  },
+  {
+    "id": "plum",
+    "name": "آلوی تازه",
+    "aliases": [
+      "آلو سیاه",
+      "آلو"
+    ],
+    "nutrition": [
+      46,
+      0.7,
+      11.42,
+      0.28
+    ],
+    "units": {},
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "آلوی تازه",
+    "source": "USDA SR Legacy · 169949",
+    "sourceDescription": "Plums, raw"
+  },
+  {
+    "id": "cherry",
+    "name": "گیلاس شیرین",
+    "aliases": [
+      "گیلاس",
+      "گیلاس تازه"
+    ],
+    "nutrition": [
+      63,
+      1.06,
+      16.01,
+      0.2
+    ],
+    "units": {},
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "گیلاس شیرین",
+    "source": "USDA SR Legacy · 171719",
+    "sourceDescription": "Cherries, sweet, raw"
+  },
+  {
+    "id": "raisins",
+    "name": "کشمش تیره",
+    "aliases": [
+      "کشمش",
+      "کشمش پلویی"
+    ],
+    "nutrition": [
+      299,
+      3.3,
+      79.32,
+      0.25
+    ],
+    "units": {},
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "کشمش تیره",
+    "source": "USDA SR Legacy · 168165",
+    "sourceDescription": "Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)"
+  },
+  {
+    "id": "prunes",
+    "name": "آلوی خشک",
+    "aliases": [
+      "آلو خشک",
+      "آلو خورشتی"
+    ],
+    "nutrition": [
+      339,
+      3.7,
+      89.07,
+      0.73
+    ],
+    "units": {
+      "پیمانه": 132
+    },
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "آلوی خشک",
+    "source": "USDA SR Legacy · 168160",
+    "sourceDescription": "Prunes, dehydrated (low-moisture), uncooked"
+  },
+  {
+    "id": "beets",
+    "name": "چغندر پخته",
+    "aliases": [
+      "لبو",
+      "چغندر آب پز"
+    ],
+    "nutrition": [
+      44,
+      1.68,
+      9.96,
+      0.18
+    ],
+    "units": {},
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "چغندر پخته",
+    "source": "USDA SR Legacy · 169146",
+    "sourceDescription": "Beets, cooked, boiled, drained"
+  },
+  {
+    "id": "okra",
+    "name": "بامیهٔ پخته",
+    "aliases": [
+      "بامیه خورشتی"
+    ],
+    "nutrition": [
+      22,
+      1.87,
+      4.51,
+      0.21
+    ],
+    "units": {},
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "بامیهٔ پخته",
+    "source": "USDA SR Legacy · 169261",
+    "sourceDescription": "Okra, cooked, boiled, drained, without salt"
+  },
+  {
+    "id": "celery",
+    "name": "کرفس پخته",
+    "aliases": [
+      "کرفس"
+    ],
+    "nutrition": [
+      18,
+      0.83,
+      4,
+      0.16
+    ],
+    "units": {},
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "کرفس پخته",
+    "source": "USDA SR Legacy · 169989",
+    "sourceDescription": "Celery, cooked, boiled, drained, without salt"
+  },
+  {
+    "id": "turnip",
+    "name": "شلغم پخته",
+    "aliases": [
+      "شلغم",
+      "شلغم آب پز"
+    ],
+    "nutrition": [
+      22,
+      0.71,
+      5.06,
+      0.08
+    ],
+    "units": {},
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "شلغم پخته",
+    "source": "USDA SR Legacy · 170058",
+    "sourceDescription": "Turnips, cooked, boiled, drained, without salt"
+  },
+  {
+    "id": "cauliflower",
+    "name": "گل‌کلم پخته",
+    "aliases": [
+      "گل کلم"
+    ],
+    "nutrition": [
+      23,
+      1.84,
+      4.11,
+      0.45
+    ],
+    "units": {},
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "گل‌کلم پخته",
+    "source": "USDA SR Legacy · 170397",
+    "sourceDescription": "Cauliflower, cooked, boiled, drained, without salt"
+  },
+  {
+    "id": "cabbage",
+    "name": "کلم پخته",
+    "aliases": [
+      "کلم برگ",
+      "کلم سفید پخته"
+    ],
+    "nutrition": [
+      23,
+      1.27,
+      5.51,
+      0.06
+    ],
+    "units": {},
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "کلم پخته",
+    "source": "USDA SR Legacy · 169976",
+    "sourceDescription": "Cabbage, cooked, boiled, drained, without salt"
+  },
+  {
+    "id": "broccoli",
+    "name": "بروکلی پخته",
+    "aliases": [
+      "بروکلی",
+      "کلم بروکلی"
+    ],
+    "nutrition": [
+      35,
+      2.38,
+      7.18,
+      0.41
+    ],
+    "units": {},
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "بروکلی پخته",
+    "source": "USDA SR Legacy · 169967",
+    "sourceDescription": "Broccoli, cooked, boiled, drained, without salt"
+  },
+  {
+    "id": "lettuce",
+    "name": "کاهوی رومی",
+    "aliases": [
+      "کاهو",
+      "کاهو خام"
+    ],
+    "nutrition": [
+      17,
+      1.23,
+      3.29,
+      0.3
+    ],
+    "units": {},
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "کاهوی رومی",
+    "source": "USDA SR Legacy · 169247",
+    "sourceDescription": "Lettuce, cos or romaine, raw"
+  },
+  {
+    "id": "radish",
+    "name": "تربچه",
+    "aliases": [
+      "تربچه خام"
+    ],
+    "nutrition": [
+      16,
+      0.68,
+      3.4,
+      0.1
+    ],
+    "units": {
+      "عدد": 9,
+      "برش": 1
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "تربچه",
+    "source": "USDA SR Legacy · 169276",
+    "sourceDescription": "Radishes, raw"
+  },
+  {
+    "id": "garlic",
+    "name": "سیر تازه",
+    "aliases": [
+      "سیر"
+    ],
+    "nutrition": [
+      149,
+      6.36,
+      33.06,
+      0.5
+    ],
+    "units": {
+      "پیمانه": 136
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "سیر تازه",
+    "source": "USDA SR Legacy · 169230",
+    "sourceDescription": "Garlic, raw"
+  },
+  {
+    "id": "scallion",
+    "name": "پیازچه",
+    "aliases": [
+      "پیازچه خام"
+    ],
+    "nutrition": [
+      32,
+      1.83,
+      7.34,
+      0.19
+    ],
+    "units": {
+      "عدد": 25
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "پیازچه",
+    "source": "USDA SR Legacy · 170005",
+    "sourceDescription": "Onions, spring or scallions (includes tops and bulb), raw"
+  },
+  {
+    "id": "bellpepper",
+    "name": "فلفل دلمه‌ای سبز",
+    "aliases": [
+      "فلفل دلمه",
+      "فلفل دلمه ای"
+    ],
+    "nutrition": [
+      20,
+      0.86,
+      4.64,
+      0.17
+    ],
+    "units": {
+      "قاشق غذاخوری": 9.3,
+      "عدد": 164
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "فلفل دلمه‌ای سبز",
+    "source": "USDA SR Legacy · 170427",
+    "sourceDescription": "Peppers, sweet, green, raw"
+  },
+  {
+    "id": "tamarind",
+    "name": "تمر هندی ساده",
+    "aliases": [
+      "تمر هندی",
+      "تمرهندی"
+    ],
+    "nutrition": [
+      239,
+      2.8,
+      62.5,
+      0.6
+    ],
+    "units": {},
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "تمر هندی ساده",
+    "source": "USDA SR Legacy · 167763",
+    "sourceDescription": "Tamarinds, raw"
+  },
+  {
+    "id": "olive",
+    "name": "زیتون سبز شور",
+    "aliases": [
+      "زیتون سبز",
+      "زیتون شور"
+    ],
+    "nutrition": [
+      145,
+      1.03,
+      3.84,
+      15.32
+    ],
+    "units": {},
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "زیتون سبز شور",
+    "source": "USDA SR Legacy · 169096",
+    "sourceDescription": "Olives, pickled, canned or bottled, green"
+  },
+  {
+    "id": "pickle",
+    "name": "خیارشور شویددار",
+    "aliases": [
+      "خیار شور",
+      "خیارشور"
+    ],
+    "nutrition": [
+      12,
+      0.5,
+      2.41,
+      0.3
+    ],
+    "units": {
+      "برش": 7,
+      "عدد": 135
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "خیارشور شویددار",
+    "source": "USDA SR Legacy · 168558",
+    "sourceDescription": "Pickles, cucumber, dill or kosher dill"
+  },
+  {
+    "id": "thigh",
+    "name": "ران مرغ برشته بدون پوست",
+    "aliases": [
+      "ران مرغ",
+      "مرغ ران"
+    ],
+    "nutrition": [
+      179,
+      24.76,
+      0,
+      8.15
+    ],
+    "units": {},
+    "tags": [
+      "main"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "ران مرغ برشته بدون پوست",
+    "source": "USDA SR Legacy · 172388",
+    "sourceDescription": "Chicken, broilers or fryers, thigh, meat only, cooked, roasted"
+  },
+  {
+    "id": "carp",
+    "name": "ماهی کپور پخته",
+    "aliases": [
+      "ماهی کپور",
+      "کپور"
+    ],
+    "nutrition": [
+      162,
+      22.86,
+      0,
+      7.17
+    ],
+    "units": {},
+    "tags": [
+      "main"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "known": true,
+    "ingredients": "ماهی کپور پخته",
+    "source": "USDA SR Legacy · 174185",
+    "sourceDescription": "Fish, carp, cooked, dry heat"
+  },
+  {
+    "id": "shrimp",
+    "name": "میگوی پخته",
+    "aliases": [
+      "میگو",
+      "میگو آب پز"
+    ],
+    "nutrition": [
+      119,
+      22.78,
+      1.52,
+      1.7
+    ],
+    "units": {},
+    "tags": [
+      "main"
+    ],
+    "allergens": [
+      "shellfish"
+    ],
+    "known": true,
+    "ingredients": "میگوی پخته",
+    "source": "USDA SR Legacy · 171971",
+    "sourceDescription": "Crustaceans, shrimp, mixed species, cooked, moist heat (may contain additives to retain moisture)"
+  },
+  {
+    "id": "chickenliver",
+    "name": "جگر مرغ پخته",
+    "aliases": [
+      "جگر مرغ"
+    ],
+    "nutrition": [
+      167,
+      24.46,
+      0.87,
+      6.51
+    ],
+    "units": {},
+    "tags": [
+      "main"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "جگر مرغ پخته",
+    "source": "USDA SR Legacy · 171061",
+    "sourceDescription": "Chicken, liver, all classes, cooked, simmered"
+  },
+  {
+    "id": "hazelnut",
+    "name": "فندق خام",
+    "aliases": [
+      "فندق"
+    ],
+    "nutrition": [
+      628,
+      14.95,
+      16.7,
+      60.75
+    ],
+    "units": {},
+    "tags": [
+      "snack"
+    ],
+    "allergens": [
+      "nuts"
+    ],
+    "known": true,
+    "ingredients": "فندق خام",
+    "source": "USDA SR Legacy · 170581",
+    "sourceDescription": "Nuts, hazelnuts or filberts"
+  },
+  {
+    "id": "peanut",
+    "name": "بادام‌زمینی خام",
+    "aliases": [
+      "بادام زمینی",
+      "بادام زمینی خام"
+    ],
+    "nutrition": [
+      567,
+      25.8,
+      16.13,
+      49.24
+    ],
+    "units": {
+      "پیمانه": 146
+    },
+    "tags": [
+      "snack"
+    ],
+    "allergens": [
+      "peanut"
+    ],
+    "known": true,
+    "ingredients": "بادام‌زمینی خام",
+    "source": "USDA SR Legacy · 172430",
+    "sourceDescription": "Peanuts, all types, raw"
+  },
+  {
+    "id": "pumpkinseed",
+    "name": "مغز تخمهٔ کدو",
+    "aliases": [
+      "تخمه کدو",
+      "دانه کدو"
+    ],
+    "nutrition": [
+      559,
+      30.23,
+      10.71,
+      49.05
+    ],
+    "units": {
+      "پیمانه": 129
+    },
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "مغز تخمهٔ کدو",
+    "source": "USDA SR Legacy · 170556",
+    "sourceDescription": "Seeds, pumpkin and squash seed kernels, dried"
+  },
+  {
+    "id": "tahini",
+    "name": "اردهٔ کنجد",
+    "aliases": [
+      "ارده",
+      "ارده کنجد"
+    ],
+    "nutrition": [
+      595,
+      17,
+      21.19,
+      53.76
+    ],
+    "units": {
+      "قاشق غذاخوری": 15
+    },
+    "tags": [
+      "breakfast",
+      "snack"
+    ],
+    "allergens": [
+      "sesame"
+    ],
+    "known": true,
+    "ingredients": "اردهٔ کنجد",
+    "source": "USDA SR Legacy · 170189",
+    "sourceDescription": "Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)"
+  },
+  {
+    "id": "butter",
+    "name": "کرهٔ بدون نمک",
+    "aliases": [
+      "کره",
+      "کره حیوانی"
+    ],
+    "nutrition": [
+      717,
+      0.85,
+      0.06,
+      81.11
+    ],
+    "units": {
+      "قاشق غذاخوری": 14.2,
+      "پیمانه": 227
+    },
+    "tags": [
+      "breakfast"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "known": true,
+    "ingredients": "کرهٔ بدون نمک",
+    "source": "USDA SR Legacy · 173430",
+    "sourceDescription": "Butter, without salt"
+  },
+  {
+    "id": "wheatflour",
+    "name": "آرد سفید گندم",
+    "aliases": [
+      "آرد گندم",
+      "آرد سفید"
+    ],
+    "nutrition": [
+      364,
+      10.33,
+      76.31,
+      0.98
+    ],
+    "units": {
+      "پیمانه": 125
+    },
+    "tags": [],
+    "allergens": [
+      "wheat"
+    ],
+    "known": true,
+    "ingredients": "آرد سفید گندم",
+    "source": "USDA SR Legacy · 169761",
+    "sourceDescription": "Wheat flour, white, all-purpose, unenriched"
+  },
+  {
+    "id": "wholeflour",
+    "name": "آرد کامل گندم",
+    "aliases": [
+      "آرد سبوس دار",
+      "آرد کامل"
+    ],
+    "nutrition": [
+      340,
+      13.21,
+      71.97,
+      2.5
+    ],
+    "units": {
+      "پیمانه": 120
+    },
+    "tags": [],
+    "allergens": [
+      "wheat"
+    ],
+    "known": true,
+    "ingredients": "آرد کامل گندم",
+    "source": "USDA SR Legacy · 168893",
+    "sourceDescription": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+  },
+  {
+    "id": "riceflour",
+    "name": "آرد برنج",
+    "aliases": [
+      "آرد سفید برنج"
+    ],
+    "nutrition": [
+      366,
+      5.95,
+      80.13,
+      1.42
+    ],
+    "units": {
+      "پیمانه": 158
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "آرد برنج",
+    "source": "USDA SR Legacy · 169714",
+    "sourceDescription": "Rice flour, white, unenriched"
+  },
+  {
+    "id": "yeast",
+    "name": "خمیرمایهٔ خشک",
+    "aliases": [
+      "مخمر نانوایی",
+      "خمیرمایه"
+    ],
+    "nutrition": [
+      325,
+      40.44,
+      41.22,
+      7.61
+    ],
+    "units": {
+      "قاشق غذاخوری": 12
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "خمیرمایهٔ خشک",
+    "source": "USDA SR Legacy · 175043",
+    "sourceDescription": "Leavening agents, yeast, baker's, active dry"
+  },
+  {
+    "id": "salt",
+    "name": "نمک خوراکی",
+    "aliases": [
+      "نمک"
+    ],
+    "nutrition": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "units": {
+      "قاشق غذاخوری": 18,
+      "پیمانه": 292
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "نمک خوراکی",
+    "source": "USDA SR Legacy · 173468",
+    "sourceDescription": "Salt, table"
+  },
+  {
+    "id": "sugar",
+    "name": "شکر سفید",
+    "aliases": [
+      "شکر"
+    ],
+    "nutrition": [
+      387,
+      0,
+      99.98,
+      0
+    ],
+    "units": {
+      "پیمانه": 200
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "شکر سفید",
+    "source": "USDA SR Legacy · 169655",
+    "sourceDescription": "Sugars, granulated"
+  },
+  {
+    "id": "saffron",
+    "name": "زعفران",
+    "aliases": [
+      "زعفران خشک"
+    ],
+    "nutrition": [
+      310,
+      11.43,
+      65.37,
+      5.85
+    ],
+    "units": {
+      "قاشق غذاخوری": 2.1
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "زعفران",
+    "source": "USDA SR Legacy · 170934",
+    "sourceDescription": "Spices, saffron"
+  },
+  {
+    "id": "turmeric",
+    "name": "زردچوبه",
+    "aliases": [
+      "ادویه زردچوبه"
+    ],
+    "nutrition": [
+      312,
+      9.68,
+      67.14,
+      3.25
+    ],
+    "units": {
+      "قاشق غذاخوری": 9.4
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "زردچوبه",
+    "source": "USDA SR Legacy · 172231",
+    "sourceDescription": "Spices, turmeric, ground"
+  },
+  {
+    "id": "cumin",
+    "name": "زیرهٔ سبز",
+    "aliases": [
+      "زیره",
+      "زیره سبز"
+    ],
+    "nutrition": [
+      375,
+      17.81,
+      44.24,
+      22.27
+    ],
+    "units": {},
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "زیرهٔ سبز",
+    "source": "USDA SR Legacy · 170923",
+    "sourceDescription": "Spices, cumin seed"
+  },
+  {
+    "id": "cinnamon",
+    "name": "دارچین",
+    "aliases": [
+      "دارچین آسیاب شده"
+    ],
+    "nutrition": [
+      247,
+      3.99,
+      80.59,
+      1.24
+    ],
+    "units": {
+      "قاشق غذاخوری": 7.8
+    },
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "دارچین",
+    "source": "USDA SR Legacy · 171320",
+    "sourceDescription": "Spices, cinnamon, ground"
+  },
+  {
+    "id": "cardamom",
+    "name": "هل آسیاب‌شده",
+    "aliases": [
+      "هل"
+    ],
+    "nutrition": [
+      311,
+      10.76,
+      68.47,
+      6.7
+    ],
+    "units": {},
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "هل آسیاب‌شده",
+    "source": "USDA SR Legacy · 170919",
+    "sourceDescription": "Spices, cardamom"
+  },
+  {
+    "id": "pomegranatejuice",
+    "name": "آب انار بطری",
+    "aliases": [
+      "آب انار"
+    ],
+    "nutrition": [
+      54,
+      0.15,
+      13.13,
+      0.29
+    ],
+    "units": {
+      "پیمانه": 249
+    },
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "آب انار بطری",
+    "source": "USDA SR Legacy · 167787",
+    "sourceDescription": "Pomegranate juice, bottled"
+  },
+  {
+    "id": "grapejuice",
+    "name": "آب انگور بدون شکر افزوده",
+    "aliases": [
+      "آب انگور"
+    ],
+    "nutrition": [
+      60,
+      0.37,
+      14.77,
+      0.13
+    ],
+    "units": {
+      "پیمانه": 253
+    },
+    "tags": [
+      "snack"
+    ],
+    "allergens": [],
+    "known": true,
+    "ingredients": "آب انگور بدون شکر افزوده",
+    "source": "USDA SR Legacy · 173042",
+    "sourceDescription": "Grape juice, canned or bottled, unsweetened, without added ascorbic acid"
+  },
+  {
+    "id": "blacktea",
+    "name": "چای سیاه دم‌کرده",
+    "aliases": [
+      "چای",
+      "چای ساده"
+    ],
+    "nutrition": [
+      1,
+      0,
+      0.3,
+      0
+    ],
+    "units": {},
+    "tags": [],
+    "allergens": [],
+    "known": true,
+    "ingredients": "چای سیاه دم‌کرده",
+    "source": "USDA SR Legacy · 173227",
+    "sourceDescription": "Beverages, tea, black, brewed, prepared with tap water"
+  },
+  {
+    "id": "recipe-adaspolo",
+    "name": "عدس‌پلو",
+    "aliases": [
+      "عدس پلو"
+    ],
+    "nutrition": [
+      137.841,
+      4.382,
+      23.337,
+      2.942
+    ],
+    "units": {
+      "وعده": 283
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "برنج سفید پخته، عدس پخته، پیاز خام، روغن زیتون",
+    "source": "دستور مرجع آزمایشی · adaspolo",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 330
+      },
+      {
+        "id": "lentil",
+        "grams": 170
+      },
+      {
+        "id": "onion",
+        "grams": 50
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      }
+    ],
+    "finalGrams": 565
+  },
+  {
+    "id": "recipe-ghorme",
+    "name": "خورش سبزی با برنج",
+    "aliases": [
+      "قورمه سبزی",
+      "قرمه سبزی",
+      "خورشت سبزی"
+    ],
+    "nutrition": [
+      128.739,
+      7.225,
+      15.524,
+      4.181
+    ],
+    "units": {
+      "وعده": 355
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "برنج سفید پخته، گوشت چرخ‌کردهٔ گاو پخته، لوبیا قرمز پخته، اسفناج پخته، جعفری تازه، گشنیز تازه، پیاز خام، روغن زیتون",
+    "source": "دستور مرجع آزمایشی · ghorme",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 270
+      },
+      {
+        "id": "beef",
+        "grams": 105
+      },
+      {
+        "id": "kidney",
+        "grams": 100
+      },
+      {
+        "id": "spinach",
+        "grams": 110
+      },
+      {
+        "id": "parsley",
+        "grams": 35
+      },
+      {
+        "id": "coriander",
+        "grams": 35
+      },
+      {
+        "id": "onion",
+        "grams": 40
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      }
+    ],
+    "finalGrams": 710
+  },
+  {
+    "id": "recipe-kuku",
+    "name": "کوکو سبزی با نان",
+    "aliases": [
+      "کوکو سبزی",
+      "کوکوسبزی"
+    ],
+    "nutrition": [
+      152.191,
+      7.988,
+      11.471,
+      8.624
+    ],
+    "units": {
+      "وعده": 223
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "ingredients": "تخم‌مرغ آب‌پز، جعفری تازه، گشنیز تازه، شوید تازه، تره‌فرنگی پخته، روغن زیتون، نان تخت سبوس‌دار",
+    "source": "دستور مرجع آزمایشی · kuku",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "egg",
+        "grams": 200
+      },
+      {
+        "id": "parsley",
+        "grams": 45
+      },
+      {
+        "id": "coriander",
+        "grams": 45
+      },
+      {
+        "id": "dill",
+        "grams": 25
+      },
+      {
+        "id": "leek",
+        "grams": 45
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      },
+      {
+        "id": "flatbread",
+        "grams": 70
+      }
+    ],
+    "finalGrams": 445
+  },
+  {
+    "id": "recipe-ash",
+    "name": "آش حبوبات و رشتهٔ گندمی",
+    "aliases": [
+      "آش رشته",
+      "آش",
+      "اش رشته"
+    ],
+    "nutrition": [
+      113.568,
+      5.448,
+      17.48,
+      2.756
+    ],
+    "units": {
+      "وعده": 365
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "wheat"
+    ],
+    "ingredients": "نخود پخته، لوبیا سفید پخته، عدس پخته، اسفناج پخته، تره‌فرنگی پخته، رشتهٔ گندمی پخته، پیاز خام، روغن زیتون، آب",
+    "source": "دستور مرجع آزمایشی · ash",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "chickpea",
+        "grams": 105
+      },
+      {
+        "id": "whitebean",
+        "grams": 100
+      },
+      {
+        "id": "lentil",
+        "grams": 100
+      },
+      {
+        "id": "spinach",
+        "grams": 105
+      },
+      {
+        "id": "leek",
+        "grams": 70
+      },
+      {
+        "id": "pasta",
+        "grams": 130
+      },
+      {
+        "id": "onion",
+        "grams": 45
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      },
+      {
+        "id": "water",
+        "grams": 60
+      }
+    ],
+    "finalGrams": 730
+  },
+  {
+    "id": "recipe-adasi",
+    "name": "عدسی با نان",
+    "aliases": [
+      "عدسی",
+      "خوراک عدس"
+    ],
+    "nutrition": [
+      137.474,
+      6.514,
+      22.38,
+      3.031
+    ],
+    "units": {
+      "وعده": 195
+    },
+    "tags": [
+      "breakfast",
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "wheat"
+    ],
+    "ingredients": "عدس پخته، پیاز خام، سیب‌زمینی آب‌پز، روغن زیتون، نان تخت سبوس‌دار، آب",
+    "source": "دستور مرجع آزمایشی · adasi",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "lentil",
+        "grams": 205
+      },
+      {
+        "id": "onion",
+        "grams": 45
+      },
+      {
+        "id": "potato",
+        "grams": 55
+      },
+      {
+        "id": "oliveoil",
+        "grams": 10
+      },
+      {
+        "id": "flatbread",
+        "grams": 55
+      },
+      {
+        "id": "water",
+        "grams": 20
+      }
+    ],
+    "finalGrams": 390
+  },
+  {
+    "id": "recipe-barleysoup",
+    "name": "سوپ جو و مرغ",
+    "aliases": [
+      "سوپ جو",
+      "سوپ مرغ"
+    ],
+    "nutrition": [
+      98.667,
+      8.04,
+      10.977,
+      2.477
+    ],
+    "units": {
+      "وعده": 338
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "جو پوست‌کندهٔ پخته، سینهٔ مرغ برشته، هویج پخته، پیاز خام، روغن زیتون، آب",
+    "source": "دستور مرجع آزمایشی · barleysoup",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "barley",
+        "grams": 220
+      },
+      {
+        "id": "chicken",
+        "grams": 155
+      },
+      {
+        "id": "carrot",
+        "grams": 95
+      },
+      {
+        "id": "onion",
+        "grams": 45
+      },
+      {
+        "id": "oliveoil",
+        "grams": 10
+      },
+      {
+        "id": "water",
+        "grams": 150
+      }
+    ],
+    "finalGrams": 675
+  },
+  {
+    "id": "recipe-lubiapolo",
+    "name": "لوبیاپلو با گوشت",
+    "aliases": [
+      "لوبیا پلو",
+      "لوبیاپلو"
+    ],
+    "nutrition": [
+      140.356,
+      8.267,
+      15.818,
+      4.656
+    ],
+    "units": {
+      "وعده": 295
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "برنج سفید پخته، گوشت چرخ‌کردهٔ گاو پخته، لوبیاسبز پخته، گوجه‌فرنگی خام، روغن زیتون",
+    "source": "دستور مرجع آزمایشی · lubiapolo",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 295
+      },
+      {
+        "id": "beef",
+        "grams": 135
+      },
+      {
+        "id": "greenbean",
+        "grams": 110
+      },
+      {
+        "id": "tomato",
+        "grams": 40
+      },
+      {
+        "id": "oliveoil",
+        "grams": 10
+      }
+    ],
+    "finalGrams": 590
+  },
+  {
+    "id": "recipe-estamboli",
+    "name": "دمی گوجه با سیب‌زمینی",
+    "aliases": [
+      "استانبولی پلو",
+      "دمی گوجه",
+      "استامبولی"
+    ],
+    "nutrition": [
+      115.778,
+      2.013,
+      20.058,
+      2.988
+    ],
+    "units": {
+      "وعده": 270
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "برنج سفید پخته، سیب‌زمینی آب‌پز، گوجه‌فرنگی خام، پیاز خام، روغن زیتون",
+    "source": "دستور مرجع آزمایشی · estamboli",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 285
+      },
+      {
+        "id": "potato",
+        "grams": 100
+      },
+      {
+        "id": "tomato",
+        "grams": 95
+      },
+      {
+        "id": "onion",
+        "grams": 45
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      }
+    ],
+    "finalGrams": 540
+  },
+  {
+    "id": "recipe-joojeh",
+    "name": "جوجه با برنج و گوجه",
+    "aliases": [
+      "جوجه کباب",
+      "چلو جوجه"
+    ],
+    "nutrition": [
+      143.072,
+      10.243,
+      15.877,
+      3.882
+    ],
+    "units": {
+      "وعده": 278
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "برنج سفید پخته، سینهٔ مرغ برشته، گوجه‌فرنگی خام، روغن زیتون، آب لیموی تازه",
+    "source": "دستور مرجع آزمایشی · joojeh",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 300
+      },
+      {
+        "id": "chicken",
+        "grams": 155
+      },
+      {
+        "id": "tomato",
+        "grams": 75
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      },
+      {
+        "id": "lemon",
+        "grams": 10
+      }
+    ],
+    "finalGrams": 555
+  },
+  {
+    "id": "recipe-kabob",
+    "name": "گوشت کبابی با برنج و گوجه",
+    "aliases": [
+      "چلو کباب",
+      "چلوکباب",
+      "کباب تابه ای"
+    ],
+    "nutrition": [
+      152.324,
+      9.52,
+      15.666,
+      5.342
+    ],
+    "units": {
+      "وعده": 278
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "برنج سفید پخته، گوشت چرخ‌کردهٔ گاو پخته، گوجه‌فرنگی خام، پیاز خام، روغن زیتون",
+    "source": "دستور مرجع آزمایشی · kabob",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 290
+      },
+      {
+        "id": "beef",
+        "grams": 155
+      },
+      {
+        "id": "tomato",
+        "grams": 75
+      },
+      {
+        "id": "onion",
+        "grams": 25
+      },
+      {
+        "id": "oliveoil",
+        "grams": 10
+      }
+    ],
+    "finalGrams": 555
+  },
+  {
+    "id": "recipe-mirza",
+    "name": "خوراک بادمجان و تخم‌مرغ با نان",
+    "aliases": [
+      "میرزا قاسمی",
+      "میرزاقاسمی"
+    ],
+    "nutrition": [
+      123.591,
+      4.884,
+      13.885,
+      5.929
+    ],
+    "units": {
+      "وعده": 233
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "ingredients": "بادمجان آب‌پز، گوجه‌فرنگی خام، تخم‌مرغ آب‌پز، نان تخت سبوس‌دار، روغن زیتون",
+    "source": "دستور مرجع آزمایشی · mirza",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "eggplant",
+        "grams": 170
+      },
+      {
+        "id": "tomato",
+        "grams": 100
+      },
+      {
+        "id": "egg",
+        "grams": 100
+      },
+      {
+        "id": "flatbread",
+        "grams": 80
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      }
+    ],
+    "finalGrams": 465
+  },
+  {
+    "id": "recipe-kookoo",
+    "name": "کوکو سیب‌زمینی با نان",
+    "aliases": [
+      "کوکو سیب زمینی",
+      "کتلت سیب زمینی"
+    ],
+    "nutrition": [
+      148.182,
+      5.607,
+      16.965,
+      6.656
+    ],
+    "units": {
+      "وعده": 220
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "ingredients": "سیب‌زمینی آب‌پز، تخم‌مرغ آب‌پز، پیاز خام، روغن زیتون، نان تخت سبوس‌دار",
+    "source": "دستور مرجع آزمایشی · kookoo",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "potato",
+        "grams": 225
+      },
+      {
+        "id": "egg",
+        "grams": 125
+      },
+      {
+        "id": "onion",
+        "grams": 30
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      },
+      {
+        "id": "flatbread",
+        "grams": 45
+      }
+    ],
+    "finalGrams": 440
+  },
+  {
+    "id": "recipe-omlet",
+    "name": "املت گوجه با نان",
+    "aliases": [
+      "املت",
+      "املت گوجه",
+      "نیمرو گوجه"
+    ],
+    "nutrition": [
+      154.371,
+      6.765,
+      13.916,
+      8.37
+    ],
+    "units": {
+      "وعده": 175
+    },
+    "tags": [
+      "breakfast",
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "ingredients": "تخم‌مرغ آب‌پز، گوجه‌فرنگی خام، روغن زیتون، نان تخت سبوس‌دار",
+    "source": "دستور مرجع آزمایشی · omlet",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "egg",
+        "grams": 120
+      },
+      {
+        "id": "tomato",
+        "grams": 140
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      },
+      {
+        "id": "flatbread",
+        "grams": 75
+      }
+    ],
+    "finalGrams": 350
+  },
+  {
+    "id": "recipe-nanopanir",
+    "name": "نان و پنیر و گردو",
+    "aliases": [
+      "نان پنیر گردو",
+      "نان و پنیر"
+    ],
+    "nutrition": [
+      256.721,
+      9.747,
+      25.533,
+      14.279
+    ],
+    "units": {
+      "وعده": 215
+    },
+    "tags": [
+      "breakfast"
+    ],
+    "known": true,
+    "allergens": [
+      "wheat",
+      "milk",
+      "nuts"
+    ],
+    "ingredients": "نان تخت سبوس‌دار، پنیر فتا، گردو، خیار با پوست",
+    "source": "دستور مرجع آزمایشی · nanopanir",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "flatbread",
+        "grams": 85
+      },
+      {
+        "id": "feta",
+        "grams": 60
+      },
+      {
+        "id": "walnut",
+        "grams": 25
+      },
+      {
+        "id": "cucumber",
+        "grams": 45
+      }
+    ],
+    "finalGrams": 215
+  },
+  {
+    "id": "recipe-eggbread",
+    "name": "نان و تخم‌مرغ آب‌پز",
+    "aliases": [
+      "نان تخم مرغ",
+      "صبحانه تخم مرغ"
+    ],
+    "nutrition": [
+      165.902,
+      9.305,
+      20.994,
+      5.428
+    ],
+    "units": {
+      "وعده": 255
+    },
+    "tags": [
+      "breakfast"
+    ],
+    "known": true,
+    "allergens": [
+      "wheat",
+      "egg"
+    ],
+    "ingredients": "نان تخت سبوس‌دار، تخم‌مرغ آب‌پز، گوجه‌فرنگی خام",
+    "source": "دستور مرجع آزمایشی · eggbread",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "flatbread",
+        "grams": 90
+      },
+      {
+        "id": "egg",
+        "grams": 115
+      },
+      {
+        "id": "tomato",
+        "grams": 50
+      }
+    ],
+    "finalGrams": 255
+  },
+  {
+    "id": "recipe-yogurtfruit",
+    "name": "ماست و موز و بادام",
+    "aliases": [
+      "ماست موز",
+      "ماست میوه ای"
+    ],
+    "nutrition": [
+      118.885,
+      4.483,
+      11.528,
+      6.896
+    ],
+    "units": {
+      "وعده": 260
+    },
+    "tags": [
+      "breakfast",
+      "snack"
+    ],
+    "known": true,
+    "allergens": [
+      "milk",
+      "nuts"
+    ],
+    "ingredients": "ماست ساده پرچرب، موز خام، بادام",
+    "source": "دستور مرجع آزمایشی · yogurtfruit",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "yogurt",
+        "grams": 160
+      },
+      {
+        "id": "banana",
+        "grams": 75
+      },
+      {
+        "id": "almond",
+        "grams": 25
+      }
+    ],
+    "finalGrams": 260
+  },
+  {
+    "id": "recipe-appleyogurt",
+    "name": "ماست و سیب و گردو",
+    "aliases": [
+      "ماست سیب",
+      "میان وعده سیب"
+    ],
+    "nutrition": [
+      122.522,
+      3.702,
+      8.627,
+      8.98
+    ],
+    "units": {
+      "وعده": 230
+    },
+    "tags": [
+      "breakfast",
+      "snack"
+    ],
+    "known": true,
+    "allergens": [
+      "milk",
+      "nuts"
+    ],
+    "ingredients": "ماست ساده پرچرب، سیب با پوست، گردو",
+    "source": "دستور مرجع آزمایشی · appleyogurt",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "yogurt",
+        "grams": 130
+      },
+      {
+        "id": "apple",
+        "grams": 75
+      },
+      {
+        "id": "walnut",
+        "grams": 25
+      }
+    ],
+    "finalGrams": 230
+  },
+  {
+    "id": "recipe-datesmilk",
+    "name": "شیر و خرما و بادام",
+    "aliases": [
+      "شیر خرما",
+      "خرما با شیر"
+    ],
+    "nutrition": [
+      141.333,
+      4.618,
+      17.343,
+      6.908
+    ],
+    "units": {
+      "وعده": 285
+    },
+    "tags": [
+      "breakfast",
+      "snack"
+    ],
+    "known": true,
+    "allergens": [
+      "milk",
+      "nuts"
+    ],
+    "ingredients": "شیر کامل، خرمای دگلت نور، بادام",
+    "source": "دستور مرجع آزمایشی · datesmilk",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "milk",
+        "grams": 215
+      },
+      {
+        "id": "date",
+        "grams": 45
+      },
+      {
+        "id": "almond",
+        "grams": 25
+      }
+    ],
+    "finalGrams": 285
+  },
+  {
+    "id": "recipe-oatbowl",
+    "name": "جو دوسر با شیر و موز",
+    "aliases": [
+      "اوتمیل",
+      "حریره جو دوسر"
+    ],
+    "nutrition": [
+      121.882,
+      4.797,
+      19.773,
+      3.036
+    ],
+    "units": {
+      "وعده": 340
+    },
+    "tags": [
+      "breakfast"
+    ],
+    "known": true,
+    "allergens": [
+      "milk"
+    ],
+    "ingredients": "جو دوسر خشک، شیر کامل، موز خام",
+    "source": "دستور مرجع آزمایشی · oatbowl",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "oat",
+        "grams": 55
+      },
+      {
+        "id": "milk",
+        "grams": 190
+      },
+      {
+        "id": "banana",
+        "grams": 95
+      }
+    ],
+    "finalGrams": 340
+  },
+  {
+    "id": "recipe-yogcuc",
+    "name": "ماست و خیار با گردو",
+    "aliases": [
+      "ماست خیار"
+    ],
+    "nutrition": [
+      112.259,
+      3.941,
+      5.491,
+      9.086
+    ],
+    "units": {
+      "وعده": 270
+    },
+    "tags": [
+      "breakfast",
+      "snack"
+    ],
+    "known": true,
+    "allergens": [
+      "milk",
+      "nuts"
+    ],
+    "ingredients": "ماست ساده پرچرب، خیار با پوست، گردو، شوید تازه",
+    "source": "دستور مرجع آزمایشی · yogcuc",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "yogurt",
+        "grams": 145
+      },
+      {
+        "id": "cucumber",
+        "grams": 80
+      },
+      {
+        "id": "walnut",
+        "grams": 30
+      },
+      {
+        "id": "dill",
+        "grams": 15
+      }
+    ],
+    "finalGrams": 270
+  },
+  {
+    "id": "recipe-shirazi",
+    "name": "سالاد شیرازی با نخود",
+    "aliases": [
+      "سالاد شیرازی",
+      "سالاد نخود"
+    ],
+    "nutrition": [
+      112.881,
+      3.477,
+      12.222,
+      6.057
+    ],
+    "units": {
+      "وعده": 295
+    },
+    "tags": [
+      "main",
+      "snack"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "نخود پخته، خیار با پوست، گوجه‌فرنگی خام، پیاز خام، آب لیموی تازه، روغن زیتون",
+    "source": "دستور مرجع آزمایشی · shirazi",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "chickpea",
+        "grams": 100
+      },
+      {
+        "id": "cucumber",
+        "grams": 70
+      },
+      {
+        "id": "tomato",
+        "grams": 70
+      },
+      {
+        "id": "onion",
+        "grams": 25
+      },
+      {
+        "id": "lemon",
+        "grams": 15
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      }
+    ],
+    "finalGrams": 295
+  },
+  {
+    "id": "recipe-olivieh",
+    "name": "سالاد الویهٔ مرغ و ماست",
+    "aliases": [
+      "سالاد الویه",
+      "الویه"
+    ],
+    "nutrition": [
+      130.484,
+      10.861,
+      7.591,
+      6.145
+    ],
+    "units": {
+      "وعده": 238
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "egg",
+      "milk"
+    ],
+    "ingredients": "سینهٔ مرغ برشته، سیب‌زمینی آب‌پز، تخم‌مرغ آب‌پز، ماست ساده پرچرب، خیار با پوست، روغن زیتون",
+    "source": "دستور مرجع آزمایشی · olivieh",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "chicken",
+        "grams": 120
+      },
+      {
+        "id": "potato",
+        "grams": 150
+      },
+      {
+        "id": "egg",
+        "grams": 70
+      },
+      {
+        "id": "yogurt",
+        "grams": 70
+      },
+      {
+        "id": "cucumber",
+        "grams": 50
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      }
+    ],
+    "finalGrams": 475
+  },
+  {
+    "id": "recipe-tunarice",
+    "name": "تن ماهی و کته",
+    "aliases": [
+      "تن و برنج",
+      "برنج با تن ماهی"
+    ],
+    "nutrition": [
+      137.876,
+      8.772,
+      16.955,
+      3.506
+    ],
+    "units": {
+      "وعده": 243
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "fish"
+    ],
+    "ingredients": "برنج سفید پخته، تن ماهی آبکش‌شده، گوجه‌فرنگی خام، روغن زیتون",
+    "source": "دستور مرجع آزمایشی · tunarice",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 285
+      },
+      {
+        "id": "tuna",
+        "grams": 135
+      },
+      {
+        "id": "tomato",
+        "grams": 50
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      }
+    ],
+    "finalGrams": 485
+  },
+  {
+    "id": "recipe-casserole",
+    "name": "خوراک لوبیا و سیب‌زمینی",
+    "aliases": [
+      "خوراک لوبیا",
+      "خوراک لوبیا سفید"
+    ],
+    "nutrition": [
+      111.816,
+      4.786,
+      16.918,
+      3.132
+    ],
+    "units": {
+      "وعده": 258
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "لوبیا سفید پخته، سیب‌زمینی آب‌پز، گوجه‌فرنگی خام، پیاز خام، روغن زیتون، آب",
+    "source": "دستور مرجع آزمایشی · casserole",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "whitebean",
+        "grams": 215
+      },
+      {
+        "id": "potato",
+        "grams": 120
+      },
+      {
+        "id": "tomato",
+        "grams": 100
+      },
+      {
+        "id": "onion",
+        "grams": 55
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      },
+      {
+        "id": "water",
+        "grams": 10
+      }
+    ],
+    "finalGrams": 515
+  },
+  {
+    "id": "recipe-chickrice",
+    "name": "نخودپلو با سبزیجات",
+    "aliases": [
+      "نخود پلو",
+      "برنج و نخود"
+    ],
+    "nutrition": [
+      138.683,
+      3.709,
+      22.507,
+      3.783
+    ],
+    "units": {
+      "وعده": 253
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "برنج سفید پخته، نخود پخته، هویج پخته، پیاز خام، روغن زیتون",
+    "source": "دستور مرجع آزمایشی · chickrice",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 245
+      },
+      {
+        "id": "chickpea",
+        "grams": 125
+      },
+      {
+        "id": "carrot",
+        "grams": 75
+      },
+      {
+        "id": "onion",
+        "grams": 45
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      }
+    ],
+    "finalGrams": 505
+  },
+  {
+    "id": "recipe-zucchini",
+    "name": "خوراک کدو و مرغ با بلغور",
+    "aliases": [
+      "خوراک کدو",
+      "کدو و مرغ"
+    ],
+    "nutrition": [
+      102.114,
+      9.106,
+      7.928,
+      3.939
+    ],
+    "units": {
+      "وعده": 263
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "wheat"
+    ],
+    "ingredients": "کدوی سبز پخته، سینهٔ مرغ برشته، بلغور گندم پخته، هویج پخته، روغن زیتون",
+    "source": "دستور مرجع آزمایشی · zucchini",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "zucchini",
+        "grams": 140
+      },
+      {
+        "id": "chicken",
+        "grams": 130
+      },
+      {
+        "id": "bulgur",
+        "grams": 175
+      },
+      {
+        "id": "carrot",
+        "grams": 65
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      }
+    ],
+    "finalGrams": 525
+  },
+  {
+    "id": "recipe-spinachegg",
+    "name": "تخم‌مرغ و اسفناج با نان",
+    "aliases": [
+      "املت اسفناج",
+      "اسفناج و تخم مرغ"
+    ],
+    "nutrition": [
+      173.147,
+      8.362,
+      15.575,
+      9.132
+    ],
+    "units": {
+      "وعده": 170
+    },
+    "tags": [
+      "breakfast",
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "ingredients": "تخم‌مرغ آب‌پز، اسفناج پخته، نان تخت سبوس‌دار، روغن زیتون",
+    "source": "دستور مرجع آزمایشی · spinachegg",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "egg",
+        "grams": 135
+      },
+      {
+        "id": "spinach",
+        "grams": 105
+      },
+      {
+        "id": "flatbread",
+        "grams": 85
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      }
+    ],
+    "finalGrams": 340
+  },
+  {
+    "id": "recipe-homemadedough",
+    "name": "ماست رقیق با شوید",
+    "aliases": [
+      "دوغ خانگی",
+      "دوغ ماست"
+    ],
+    "nutrition": [
+      34.145,
+      1.959,
+      2.669,
+      1.8
+    ],
+    "units": {
+      "وعده": 310
+    },
+    "tags": [
+      "snack"
+    ],
+    "known": true,
+    "allergens": [
+      "milk"
+    ],
+    "ingredients": "ماست ساده پرچرب، آب، شوید تازه",
+    "source": "دستور مرجع آزمایشی · homemadedough",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "yogurt",
+        "grams": 170
+      },
+      {
+        "id": "water",
+        "grams": 135
+      },
+      {
+        "id": "dill",
+        "grams": 5
+      }
+    ],
+    "finalGrams": 310
+  },
+  {
+    "id": "recipe-abgoosht",
+    "name": "آبگوشت بره و نخود",
+    "aliases": [
+      "دیزی",
+      "آبگوشت"
+    ],
+    "nutrition": [
+      109.72,
+      9.344,
+      13.352,
+      2.162
+    ],
+    "units": {
+      "وعده": 330
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "گوشت برهٔ برشته، نخود پخته، لوبیا سفید پخته، سیب‌زمینی آب‌پز، پیاز خام، رب گوجه‌فرنگی، آب",
+    "source": "دستور مرجع آزمایشی · abgoosht",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "lamb",
+        "grams": 140
+      },
+      {
+        "id": "chickpea",
+        "grams": 110
+      },
+      {
+        "id": "whitebean",
+        "grams": 85
+      },
+      {
+        "id": "potato",
+        "grams": 140
+      },
+      {
+        "id": "onion",
+        "grams": 50
+      },
+      {
+        "id": "tomatopaste",
+        "grams": 20
+      },
+      {
+        "id": "water",
+        "grams": 115
+      }
+    ],
+    "finalGrams": 660
+  },
+  {
+    "id": "recipe-fishrice",
+    "name": "قزل‌آلا با شویدپلو",
+    "aliases": [
+      "ماهی و برنج",
+      "سبزی پلو با ماهی"
+    ],
+    "nutrition": [
+      152.03,
+      10.153,
+      16.103,
+      4.826
+    ],
+    "units": {
+      "وعده": 253
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "fish"
+    ],
+    "ingredients": "برنج سفید پخته، قزل‌آلا پخته، شوید تازه، روغن زیتون، آب لیموی تازه",
+    "source": "دستور مرجع آزمایشی · fishrice",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 280
+      },
+      {
+        "id": "trout",
+        "grams": 180
+      },
+      {
+        "id": "dill",
+        "grams": 25
+      },
+      {
+        "id": "oliveoil",
+        "grams": 10
+      },
+      {
+        "id": "lemon",
+        "grams": 10
+      }
+    ],
+    "finalGrams": 505
+  },
+  {
+    "id": "recipe-masteherbs",
+    "name": "ماست و سبزی",
+    "aliases": [
+      "ماست ونعناع",
+      "ماست نعنا"
+    ],
+    "nutrition": [
+      54.082,
+      3.063,
+      4.589,
+      2.75
+    ],
+    "units": {
+      "وعده": 245
+    },
+    "tags": [
+      "snack"
+    ],
+    "known": true,
+    "allergens": [
+      "milk"
+    ],
+    "ingredients": "ماست ساده پرچرب، خیار با پوست، نعناع تازه",
+    "source": "دستور مرجع آزمایشی · masteherbs",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "yogurt",
+        "grams": 205
+      },
+      {
+        "id": "cucumber",
+        "grams": 35
+      },
+      {
+        "id": "mint",
+        "grams": 5
+      }
+    ],
+    "finalGrams": 245
+  },
+  {
+    "id": "recipe-breakfastfruit",
+    "name": "خرما و سیب و گردو",
+    "aliases": [
+      "صبحانه سیب و خرما"
+    ],
+    "nutrition": [
+      214.341,
+      3.608,
+      25.736,
+      12.904
+    ],
+    "units": {
+      "وعده": 205
+    },
+    "tags": [
+      "breakfast",
+      "snack"
+    ],
+    "known": true,
+    "allergens": [
+      "nuts"
+    ],
+    "ingredients": "سیب با پوست، خرمای دگلت نور، گردو",
+    "source": "دستور مرجع آزمایشی · breakfastfruit",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "apple",
+        "grams": 125
+      },
+      {
+        "id": "date",
+        "grams": 40
+      },
+      {
+        "id": "walnut",
+        "grams": 40
+      }
+    ],
+    "finalGrams": 205
+  },
+  {
+    "id": "recipe-gheymeh",
+    "name": "خورش قیمه با لپه و برنج",
+    "aliases": [
+      "قیمه",
+      "چلو قیمه",
+      "خورشت قیمه"
+    ],
+    "nutrition": [
+      146.663,
+      7.676,
+      18.74,
+      4.424
+    ],
+    "units": {
+      "وعده": 350
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "برنج سفید پخته، گوشت چرخ‌کردهٔ گاو پخته، لپهٔ پخته، سیب‌زمینی آب‌پز، پیاز خام، رب گوجه‌فرنگی، روغن زیتون، زردچوبه، آب",
+    "source": "دستور مرجع آزمایشی · gheymeh",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 290
+      },
+      {
+        "id": "beef",
+        "grams": 120
+      },
+      {
+        "id": "splitpea",
+        "grams": 100
+      },
+      {
+        "id": "potato",
+        "grams": 90
+      },
+      {
+        "id": "onion",
+        "grams": 45
+      },
+      {
+        "id": "tomatopaste",
+        "grams": 25
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      },
+      {
+        "id": "turmeric",
+        "grams": 2
+      },
+      {
+        "id": "water",
+        "grams": 35
+      }
+    ],
+    "finalGrams": 700
+  },
+  {
+    "id": "recipe-gheymehbademjan",
+    "name": "قیمه بادمجان با برنج",
+    "aliases": [
+      "قیمه بادمجان",
+      "خورشت قیمه بادمجان"
+    ],
+    "nutrition": [
+      138.085,
+      7.087,
+      16.829,
+      4.69
+    ],
+    "units": {
+      "وعده": 358
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "برنج سفید پخته، گوشت چرخ‌کردهٔ گاو پخته، لپهٔ پخته، بادمجان آب‌پز، پیاز خام، رب گوجه‌فرنگی، روغن زیتون، زردچوبه، آب",
+    "source": "دستور مرجع آزمایشی · gheymehbademjan",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 280
+      },
+      {
+        "id": "beef",
+        "grams": 115
+      },
+      {
+        "id": "splitpea",
+        "grams": 90
+      },
+      {
+        "id": "eggplant",
+        "grams": 145
+      },
+      {
+        "id": "onion",
+        "grams": 40
+      },
+      {
+        "id": "tomatopaste",
+        "grams": 25
+      },
+      {
+        "id": "oliveoil",
+        "grams": 18
+      },
+      {
+        "id": "turmeric",
+        "grams": 2
+      },
+      {
+        "id": "water",
+        "grams": 30
+      }
+    ],
+    "finalGrams": 715
+  },
+  {
+    "id": "recipe-fesenjan",
+    "name": "فسنجان مرغ با برنج",
+    "aliases": [
+      "فسنجان",
+      "فسنجون",
+      "خورشت فسنجان"
+    ],
+    "nutrition": [
+      187.077,
+      8.486,
+      16.101,
+      10.112
+    ],
+    "units": {
+      "وعده": 325
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "nuts"
+    ],
+    "ingredients": "برنج سفید پخته، ران مرغ برشته بدون پوست، گردو، آب انار بطری، پیاز خام، روغن زیتون، آب",
+    "source": "دستور مرجع آزمایشی · fesenjan",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 280
+      },
+      {
+        "id": "thigh",
+        "grams": 150
+      },
+      {
+        "id": "walnut",
+        "grams": 65
+      },
+      {
+        "id": "pomegranatejuice",
+        "grams": 100
+      },
+      {
+        "id": "onion",
+        "grams": 40
+      },
+      {
+        "id": "oliveoil",
+        "grams": 10
+      },
+      {
+        "id": "water",
+        "grams": 40
+      }
+    ],
+    "finalGrams": 650
+  },
+  {
+    "id": "recipe-karafs",
+    "name": "خورش کرفس و گوشت با برنج",
+    "aliases": [
+      "خورشت کرفس",
+      "کرفس پلو"
+    ],
+    "nutrition": [
+      116.868,
+      6.61,
+      13.795,
+      3.797
+    ],
+    "units": {
+      "وعده": 340
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "برنج سفید پخته، گوشت برهٔ برشته، کرفس پخته، جعفری تازه، نعناع تازه، پیاز خام، آب لیموی تازه، روغن زیتون، آب",
+    "source": "دستور مرجع آزمایشی · karafs",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 280
+      },
+      {
+        "id": "lamb",
+        "grams": 120
+      },
+      {
+        "id": "celery",
+        "grams": 150
+      },
+      {
+        "id": "parsley",
+        "grams": 45
+      },
+      {
+        "id": "mint",
+        "grams": 10
+      },
+      {
+        "id": "onion",
+        "grams": 45
+      },
+      {
+        "id": "lemon",
+        "grams": 15
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      },
+      {
+        "id": "water",
+        "grams": 40
+      }
+    ],
+    "finalGrams": 680
+  },
+  {
+    "id": "recipe-bamieh",
+    "name": "خورش بامیه و گوشت با برنج",
+    "aliases": [
+      "خورشت بامیه",
+      "خورش بامیه"
+    ],
+    "nutrition": [
+      118.609,
+      6.372,
+      14.304,
+      3.947
+    ],
+    "units": {
+      "وعده": 330
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "برنج سفید پخته، گوشت چرخ‌کردهٔ گاو پخته، بامیهٔ پخته، گوجه‌فرنگی خام، پیاز خام، رب گوجه‌فرنگی، روغن زیتون، زردچوبه، آب",
+    "source": "دستور مرجع آزمایشی · bamieh",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 270
+      },
+      {
+        "id": "beef",
+        "grams": 105
+      },
+      {
+        "id": "okra",
+        "grams": 150
+      },
+      {
+        "id": "tomato",
+        "grams": 70
+      },
+      {
+        "id": "onion",
+        "grams": 40
+      },
+      {
+        "id": "tomatopaste",
+        "grams": 20
+      },
+      {
+        "id": "oliveoil",
+        "grams": 12
+      },
+      {
+        "id": "turmeric",
+        "grams": 2
+      },
+      {
+        "id": "water",
+        "grams": 35
+      }
+    ],
+    "finalGrams": 660
+  },
+  {
+    "id": "recipe-aloo",
+    "name": "خورش مرغ و آلو با برنج",
+    "aliases": [
+      "خورش آلو",
+      "مرغ و آلو"
+    ],
+    "nutrition": [
+      150.826,
+      7.373,
+      20.742,
+      4.371
+    ],
+    "units": {
+      "وعده": 333
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "برنج سفید پخته، ران مرغ برشته بدون پوست، آلوی خشک، هویج پخته، پیاز خام، روغن زیتون، زردچوبه، آب",
+    "source": "دستور مرجع آزمایشی · aloo",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 270
+      },
+      {
+        "id": "thigh",
+        "grams": 155
+      },
+      {
+        "id": "prunes",
+        "grams": 55
+      },
+      {
+        "id": "carrot",
+        "grams": 95
+      },
+      {
+        "id": "onion",
+        "grams": 40
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      },
+      {
+        "id": "turmeric",
+        "grams": 2
+      },
+      {
+        "id": "water",
+        "grams": 45
+      }
+    ],
+    "finalGrams": 665
+  },
+  {
+    "id": "recipe-alooesfenaj",
+    "name": "خورش آلو و اسفناج با برنج",
+    "aliases": [
+      "آلو اسفناج",
+      "خورشت آلو اسفناج"
+    ],
+    "nutrition": [
+      135.974,
+      6.71,
+      20.224,
+      3.334
+    ],
+    "units": {
+      "وعده": 325
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "برنج سفید پخته، گوشت برهٔ برشته، اسفناج پخته، آلوی خشک، پیاز خام، روغن زیتون، آب",
+    "source": "دستور مرجع آزمایشی · alooesfenaj",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 275
+      },
+      {
+        "id": "lamb",
+        "grams": 105
+      },
+      {
+        "id": "spinach",
+        "grams": 140
+      },
+      {
+        "id": "prunes",
+        "grams": 50
+      },
+      {
+        "id": "onion",
+        "grams": 45
+      },
+      {
+        "id": "oliveoil",
+        "grams": 12
+      },
+      {
+        "id": "water",
+        "grams": 40
+      }
+    ],
+    "finalGrams": 650
+  },
+  {
+    "id": "recipe-havijpolo",
+    "name": "هویج‌پلو با مرغ",
+    "aliases": [
+      "هویج پلو",
+      "هویچ پلو"
+    ],
+    "nutrition": [
+      145.168,
+      7.008,
+      19.356,
+      4.357
+    ],
+    "units": {
+      "وعده": 313
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "برنج سفید پخته، ران مرغ برشته بدون پوست، هویج پخته، کشمش تیره، پیاز خام، روغن زیتون، زعفران",
+    "source": "دستور مرجع آزمایشی · havijpolo",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 290
+      },
+      {
+        "id": "thigh",
+        "grams": 135
+      },
+      {
+        "id": "carrot",
+        "grams": 135
+      },
+      {
+        "id": "raisins",
+        "grams": 30
+      },
+      {
+        "id": "onion",
+        "grams": 40
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      },
+      {
+        "id": "saffron",
+        "grams": 1
+      }
+    ],
+    "finalGrams": 625
+  },
+  {
+    "id": "recipe-adaspolo-raisins",
+    "name": "عدس‌پلو با کشمش و گوشت",
+    "aliases": [
+      "عدس پلو کشمش",
+      "عدس پلو با گوشت"
+    ],
+    "nutrition": [
+      163.542,
+      8.052,
+      23.001,
+      4.464
+    ],
+    "units": {
+      "وعده": 320
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "برنج سفید پخته، عدس پخته، گوشت چرخ‌کردهٔ گاو پخته، کشمش تیره، پیاز خام، روغن زیتون، دارچین",
+    "source": "دستور مرجع آزمایشی · adaspolo-raisins",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 280
+      },
+      {
+        "id": "lentil",
+        "grams": 150
+      },
+      {
+        "id": "beef",
+        "grams": 100
+      },
+      {
+        "id": "raisins",
+        "grams": 40
+      },
+      {
+        "id": "onion",
+        "grams": 60
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      },
+      {
+        "id": "cinnamon",
+        "grams": 1
+      }
+    ],
+    "finalGrams": 640
+  },
+  {
+    "id": "recipe-kalam",
+    "name": "کلم‌پلو با گوشت و سبزی",
+    "aliases": [
+      "کلم پلو",
+      "کلم پلو شیرازی"
+    ],
+    "nutrition": [
+      133.468,
+      7.316,
+      14.901,
+      4.86
+    ],
+    "units": {
+      "وعده": 325
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "برنج سفید پخته، گوشت چرخ‌کردهٔ گاو پخته، کلم پخته، جعفری تازه، شوید تازه، پیاز خام، روغن زیتون، زردچوبه",
+    "source": "دستور مرجع آزمایشی · kalam",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 285
+      },
+      {
+        "id": "beef",
+        "grams": 125
+      },
+      {
+        "id": "cabbage",
+        "grams": 145
+      },
+      {
+        "id": "parsley",
+        "grams": 35
+      },
+      {
+        "id": "dill",
+        "grams": 25
+      },
+      {
+        "id": "onion",
+        "grams": 35
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      },
+      {
+        "id": "turmeric",
+        "grams": 2
+      }
+    ],
+    "finalGrams": 650
+  },
+  {
+    "id": "recipe-tahtchin",
+    "name": "ته‌چین مرغ و ماست",
+    "aliases": [
+      "ته چین مرغ",
+      "تهچین مرغ"
+    ],
+    "nutrition": [
+      155.395,
+      9.227,
+      14.784,
+      6.218
+    ],
+    "units": {
+      "وعده": 310
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "milk",
+      "egg"
+    ],
+    "ingredients": "برنج سفید پخته، ران مرغ برشته بدون پوست، ماست ساده پرچرب، تخم‌مرغ آب‌پز، روغن زیتون، زعفران",
+    "source": "دستور مرجع آزمایشی · tahtchin",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 300
+      },
+      {
+        "id": "thigh",
+        "grams": 150
+      },
+      {
+        "id": "yogurt",
+        "grams": 125
+      },
+      {
+        "id": "egg",
+        "grams": 60
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      },
+      {
+        "id": "saffron",
+        "grams": 1
+      }
+    ],
+    "finalGrams": 620
+  },
+  {
+    "id": "recipe-baghalipolo",
+    "name": "شویدپلو با نخودفرنگی و بره",
+    "aliases": [
+      "نخود فرنگی پلو"
+    ],
+    "nutrition": [
+      148.083,
+      9.136,
+      17.155,
+      4.507
+    ],
+    "units": {
+      "وعده": 303
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "برنج سفید پخته، نخودفرنگی پخته، گوشت برهٔ برشته، شوید تازه، روغن زیتون، پیاز خام",
+    "source": "دستور مرجع آزمایشی · baghalipolo",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 280
+      },
+      {
+        "id": "greenpea",
+        "grams": 125
+      },
+      {
+        "id": "lamb",
+        "grams": 140
+      },
+      {
+        "id": "dill",
+        "grams": 30
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      },
+      {
+        "id": "onion",
+        "grams": 35
+      }
+    ],
+    "finalGrams": 605
+  },
+  {
+    "id": "recipe-meigoo",
+    "name": "میگوپلو با سبزی و تمرهندی",
+    "aliases": [
+      "میگو پلو",
+      "پلو میگو"
+    ],
+    "nutrition": [
+      132.752,
+      7.851,
+      18.469,
+      2.968
+    ],
+    "units": {
+      "وعده": 305
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "shellfish"
+    ],
+    "ingredients": "برنج سفید پخته، میگوی پخته، گشنیز تازه، پیاز خام، سیر تازه، تمر هندی ساده، رب گوجه‌فرنگی، روغن زیتون",
+    "source": "دستور مرجع آزمایشی · meigoo",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 285
+      },
+      {
+        "id": "shrimp",
+        "grams": 160
+      },
+      {
+        "id": "coriander",
+        "grams": 45
+      },
+      {
+        "id": "onion",
+        "grams": 50
+      },
+      {
+        "id": "garlic",
+        "grams": 12
+      },
+      {
+        "id": "tamarind",
+        "grams": 26
+      },
+      {
+        "id": "tomatopaste",
+        "grams": 18
+      },
+      {
+        "id": "oliveoil",
+        "grams": 14
+      }
+    ],
+    "finalGrams": 610
+  },
+  {
+    "id": "recipe-ghalieh",
+    "name": "قلیه ماهی با برنج",
+    "aliases": [
+      "قلیه ماهی",
+      "قلیه ماهی جنوبی"
+    ],
+    "nutrition": [
+      136.808,
+      7.272,
+      17.48,
+      4.208
+    ],
+    "units": {
+      "وعده": 310
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "fish"
+    ],
+    "ingredients": "برنج سفید پخته، ماهی کپور پخته، گشنیز تازه، جعفری تازه، تمر هندی ساده، سیر تازه، پیاز خام، روغن زیتون، زردچوبه، آب",
+    "source": "دستور مرجع آزمایشی · ghalieh",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 265
+      },
+      {
+        "id": "carp",
+        "grams": 145
+      },
+      {
+        "id": "coriander",
+        "grams": 75
+      },
+      {
+        "id": "parsley",
+        "grams": 25
+      },
+      {
+        "id": "tamarind",
+        "grams": 30
+      },
+      {
+        "id": "garlic",
+        "grams": 14
+      },
+      {
+        "id": "onion",
+        "grams": 50
+      },
+      {
+        "id": "oliveoil",
+        "grams": 14
+      },
+      {
+        "id": "turmeric",
+        "grams": 2
+      },
+      {
+        "id": "water",
+        "grams": 40
+      }
+    ],
+    "finalGrams": 620
+  },
+  {
+    "id": "recipe-kufteh",
+    "name": "کوفتهٔ گوشت و لپه",
+    "aliases": [
+      "کوفته تبریزی",
+      "کوفته برنجی"
+    ],
+    "nutrition": [
+      142.172,
+      10.718,
+      11.729,
+      5.714
+    ],
+    "units": {
+      "وعده": 335
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "egg"
+    ],
+    "ingredients": "گوشت چرخ‌کردهٔ گاو پخته، برنج سفید پخته، لپهٔ پخته، تخم‌مرغ آب‌پز، آلوی تازه، جعفری تازه، پیاز خام، رب گوجه‌فرنگی، روغن زیتون، آب",
+    "source": "دستور مرجع آزمایشی · kufteh",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "beef",
+        "grams": 175
+      },
+      {
+        "id": "rice",
+        "grams": 140
+      },
+      {
+        "id": "splitpea",
+        "grams": 100
+      },
+      {
+        "id": "egg",
+        "grams": 55
+      },
+      {
+        "id": "plum",
+        "grams": 55
+      },
+      {
+        "id": "parsley",
+        "grams": 35
+      },
+      {
+        "id": "onion",
+        "grams": 45
+      },
+      {
+        "id": "tomatopaste",
+        "grams": 25
+      },
+      {
+        "id": "oliveoil",
+        "grams": 10
+      },
+      {
+        "id": "water",
+        "grams": 60
+      }
+    ],
+    "finalGrams": 670
+  },
+  {
+    "id": "recipe-doplaza",
+    "name": "دوپیازهٔ سیب‌زمینی با نان",
+    "aliases": [
+      "دوپیازه آلو",
+      "دو پیازه شیرازی"
+    ],
+    "nutrition": [
+      137.598,
+      3.263,
+      24.038,
+      3.78
+    ],
+    "units": {
+      "وعده": 225
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "wheat"
+    ],
+    "ingredients": "سیب‌زمینی آب‌پز، پیاز خام، نان تخت سبوس‌دار، روغن زیتون، زردچوبه، گوجه‌فرنگی خام",
+    "source": "دستور مرجع آزمایشی · doplaza",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "potato",
+        "grams": 235
+      },
+      {
+        "id": "onion",
+        "grams": 80
+      },
+      {
+        "id": "flatbread",
+        "grams": 90
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      },
+      {
+        "id": "turmeric",
+        "grams": 2
+      },
+      {
+        "id": "tomato",
+        "grams": 45
+      }
+    ],
+    "finalGrams": 450
+  },
+  {
+    "id": "recipe-yatimcheh",
+    "name": "خوراک بادمجان و گوجه با نان",
+    "aliases": [
+      "یتیمچه",
+      "یتیمچه بادمجان"
+    ],
+    "nutrition": [
+      100.104,
+      2.401,
+      16.823,
+      3.238
+    ],
+    "units": {
+      "وعده": 265
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "wheat"
+    ],
+    "ingredients": "بادمجان آب‌پز، گوجه‌فرنگی خام، سیب‌زمینی آب‌پز، پیاز خام، نان تخت سبوس‌دار، روغن زیتون",
+    "source": "دستور مرجع آزمایشی · yatimcheh",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "eggplant",
+        "grams": 180
+      },
+      {
+        "id": "tomato",
+        "grams": 115
+      },
+      {
+        "id": "potato",
+        "grams": 95
+      },
+      {
+        "id": "onion",
+        "grams": 55
+      },
+      {
+        "id": "flatbread",
+        "grams": 80
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      }
+    ],
+    "finalGrams": 530
+  },
+  {
+    "id": "recipe-kashk-bademjan-style",
+    "name": "بادمجان و گردو با ماست و نان",
+    "aliases": [
+      "بادمجان و ماست",
+      "خوراک بادمجان با گردو"
+    ],
+    "nutrition": [
+      153.02,
+      4.088,
+      17.109,
+      8.663
+    ],
+    "units": {
+      "وعده": 248
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "milk",
+      "nuts",
+      "wheat"
+    ],
+    "ingredients": "بادمجان آب‌پز، ماست ساده پرچرب، گردو، نان تخت سبوس‌دار، پیاز خام، نعناع تازه، سیر تازه، روغن زیتون",
+    "source": "دستور مرجع آزمایشی · kashk-bademjan-style",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "eggplant",
+        "grams": 195
+      },
+      {
+        "id": "yogurt",
+        "grams": 90
+      },
+      {
+        "id": "walnut",
+        "grams": 35
+      },
+      {
+        "id": "flatbread",
+        "grams": 90
+      },
+      {
+        "id": "onion",
+        "grams": 55
+      },
+      {
+        "id": "mint",
+        "grams": 7
+      },
+      {
+        "id": "garlic",
+        "grams": 8
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      }
+    ],
+    "finalGrams": 495
+  },
+  {
+    "id": "recipe-nargesi",
+    "name": "نرگسی اسفناج با نان",
+    "aliases": [
+      "نرگسی",
+      "نرگسی اسفناج"
+    ],
+    "nutrition": [
+      131.758,
+      6.643,
+      13.779,
+      6.138
+    ],
+    "units": {
+      "وعده": 213
+    },
+    "tags": [
+      "breakfast",
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "ingredients": "اسفناج پخته، تخم‌مرغ آب‌پز، پیاز خام، نان تخت سبوس‌دار، سیر تازه، روغن زیتون",
+    "source": "دستور مرجع آزمایشی · nargesi",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "spinach",
+        "grams": 170
+      },
+      {
+        "id": "egg",
+        "grams": 115
+      },
+      {
+        "id": "onion",
+        "grams": 45
+      },
+      {
+        "id": "flatbread",
+        "grams": 80
+      },
+      {
+        "id": "garlic",
+        "grams": 6
+      },
+      {
+        "id": "oliveoil",
+        "grams": 12
+      }
+    ],
+    "finalGrams": 425
+  },
+  {
+    "id": "recipe-kotlet",
+    "name": "کتلت گوشت و سیب‌زمینی با نان",
+    "aliases": [
+      "کتلت گوشت",
+      "شامی کتلت"
+    ],
+    "nutrition": [
+      187.139,
+      11.864,
+      16.516,
+      8.312
+    ],
+    "units": {
+      "وعده": 273
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "ingredients": "گوشت چرخ‌کردهٔ گاو پخته، سیب‌زمینی آب‌پز، تخم‌مرغ آب‌پز، پیاز خام، نان تخت سبوس‌دار، روغن زیتون، زردچوبه",
+    "source": "دستور مرجع آزمایشی · kotlet",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "beef",
+        "grams": 155
+      },
+      {
+        "id": "potato",
+        "grams": 180
+      },
+      {
+        "id": "egg",
+        "grams": 65
+      },
+      {
+        "id": "onion",
+        "grams": 45
+      },
+      {
+        "id": "flatbread",
+        "grams": 85
+      },
+      {
+        "id": "oliveoil",
+        "grams": 18
+      },
+      {
+        "id": "turmeric",
+        "grams": 2
+      }
+    ],
+    "finalGrams": 545
+  },
+  {
+    "id": "recipe-shami",
+    "name": "شامی لپه با نان و گوجه",
+    "aliases": [
+      "شامی لپه",
+      "شامی پوک"
+    ],
+    "nutrition": [
+      176.726,
+      12.328,
+      16.022,
+      7.257
+    ],
+    "units": {
+      "وعده": 263
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "ingredients": "گوشت چرخ‌کردهٔ گاو پخته، لپهٔ پخته، تخم‌مرغ آب‌پز، پیاز خام، گوجه‌فرنگی خام، نان تخت سبوس‌دار، روغن زیتون",
+    "source": "دستور مرجع آزمایشی · shami",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "beef",
+        "grams": 125
+      },
+      {
+        "id": "splitpea",
+        "grams": 140
+      },
+      {
+        "id": "egg",
+        "grams": 65
+      },
+      {
+        "id": "onion",
+        "grams": 45
+      },
+      {
+        "id": "tomato",
+        "grams": 55
+      },
+      {
+        "id": "flatbread",
+        "grams": 85
+      },
+      {
+        "id": "oliveoil",
+        "grams": 14
+      }
+    ],
+    "finalGrams": 525
+  },
+  {
+    "id": "recipe-kotlet-morgh",
+    "name": "کتلت مرغ و هویج با نان",
+    "aliases": [
+      "کتلت مرغ",
+      "شامی مرغ"
+    ],
+    "nutrition": [
+      151.185,
+      12.357,
+      14.189,
+      5.053
+    ],
+    "units": {
+      "وعده": 260
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "egg",
+      "wheat"
+    ],
+    "ingredients": "سینهٔ مرغ برشته، سیب‌زمینی آب‌پز، هویج پخته، تخم‌مرغ آب‌پز، پیاز خام، نان تخت سبوس‌دار، روغن زیتون",
+    "source": "دستور مرجع آزمایشی · kotlet-morgh",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "chicken",
+        "grams": 155
+      },
+      {
+        "id": "potato",
+        "grams": 130
+      },
+      {
+        "id": "carrot",
+        "grams": 85
+      },
+      {
+        "id": "egg",
+        "grams": 50
+      },
+      {
+        "id": "onion",
+        "grams": 40
+      },
+      {
+        "id": "flatbread",
+        "grams": 65
+      },
+      {
+        "id": "oliveoil",
+        "grams": 14
+      }
+    ],
+    "finalGrams": 520
+  },
+  {
+    "id": "recipe-falafel",
+    "name": "فلافل نخود با نان و سبزی",
+    "aliases": [
+      "فلافل",
+      "فلافل نخود"
+    ],
+    "nutrition": [
+      175.863,
+      6.36,
+      24.981,
+      6.424
+    ],
+    "units": {
+      "وعده": 253
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "wheat"
+    ],
+    "ingredients": "نخود پخته، پیاز خام، جعفری تازه، سیر تازه، زیرهٔ سبز، روغن زیتون، نان تخت سبوس‌دار، کاهوی رومی، خیارشور شویددار",
+    "source": "دستور مرجع آزمایشی · falafel",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "chickpea",
+        "grams": 230
+      },
+      {
+        "id": "onion",
+        "grams": 55
+      },
+      {
+        "id": "parsley",
+        "grams": 25
+      },
+      {
+        "id": "garlic",
+        "grams": 10
+      },
+      {
+        "id": "cumin",
+        "grams": 2
+      },
+      {
+        "id": "oliveoil",
+        "grams": 24
+      },
+      {
+        "id": "flatbread",
+        "grams": 90
+      },
+      {
+        "id": "lettuce",
+        "grams": 35
+      },
+      {
+        "id": "pickle",
+        "grams": 30
+      }
+    ],
+    "finalGrams": 505
+  },
+  {
+    "id": "recipe-sambouseh",
+    "name": "سمبوسهٔ سیب‌زمینی",
+    "aliases": [
+      "سمبوسه",
+      "سمبوسه سیب زمینی"
+    ],
+    "nutrition": [
+      159.882,
+      3.126,
+      24.758,
+      5.516
+    ],
+    "units": {
+      "وعده": 263
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "wheat"
+    ],
+    "ingredients": "سیب‌زمینی آب‌پز، آرد سفید گندم، پیاز خام، جعفری تازه، روغن زیتون، زیرهٔ سبز، نمک خوراکی، آب",
+    "source": "دستور مرجع آزمایشی · sambouseh",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "potato",
+        "grams": 240
+      },
+      {
+        "id": "wheatflour",
+        "grams": 95
+      },
+      {
+        "id": "onion",
+        "grams": 65
+      },
+      {
+        "id": "parsley",
+        "grams": 35
+      },
+      {
+        "id": "oliveoil",
+        "grams": 27
+      },
+      {
+        "id": "cumin",
+        "grams": 2
+      },
+      {
+        "id": "salt",
+        "grams": 3
+      },
+      {
+        "id": "water",
+        "grams": 80
+      }
+    ],
+    "finalGrams": 525
+  },
+  {
+    "id": "recipe-ash-jow",
+    "name": "آش جو با حبوبات",
+    "aliases": [
+      "آش جو",
+      "اش جو"
+    ],
+    "nutrition": [
+      103.379,
+      4.322,
+      18.008,
+      1.958
+    ],
+    "units": {
+      "وعده": 365
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "جو پوست‌کندهٔ پخته، لوبیا قرمز پخته، نخود پخته، عدس پخته، اسفناج پخته، پیاز خام، نعناع تازه، روغن زیتون، آب",
+    "source": "دستور مرجع آزمایشی · ash-jow",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "barley",
+        "grams": 220
+      },
+      {
+        "id": "kidney",
+        "grams": 90
+      },
+      {
+        "id": "chickpea",
+        "grams": 85
+      },
+      {
+        "id": "lentil",
+        "grams": 85
+      },
+      {
+        "id": "spinach",
+        "grams": 95
+      },
+      {
+        "id": "onion",
+        "grams": 45
+      },
+      {
+        "id": "mint",
+        "grams": 8
+      },
+      {
+        "id": "oliveoil",
+        "grams": 10
+      },
+      {
+        "id": "water",
+        "grams": 140
+      }
+    ],
+    "finalGrams": 730
+  },
+  {
+    "id": "recipe-ash-reshteh-yogurt",
+    "name": "آش رشته با رویهٔ ماست و نعناع",
+    "aliases": [
+      "آش رشته با ماست",
+      "آش رشته ماستی"
+    ],
+    "nutrition": [
+      108.209,
+      5.205,
+      16.006,
+      2.905
+    ],
+    "units": {
+      "وعده": 400
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "ingredients": "نخود پخته، لوبیا سفید پخته، عدس پخته، اسفناج پخته، تره‌فرنگی پخته، رشتهٔ گندمی پخته، پیاز خام، نعناع تازه، ماست ساده پرچرب، روغن زیتون، آب",
+    "source": "دستور مرجع آزمایشی · ash-reshteh-yogurt",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "chickpea",
+        "grams": 100
+      },
+      {
+        "id": "whitebean",
+        "grams": 90
+      },
+      {
+        "id": "lentil",
+        "grams": 95
+      },
+      {
+        "id": "spinach",
+        "grams": 105
+      },
+      {
+        "id": "leek",
+        "grams": 70
+      },
+      {
+        "id": "pasta",
+        "grams": 130
+      },
+      {
+        "id": "onion",
+        "grams": 45
+      },
+      {
+        "id": "mint",
+        "grams": 8
+      },
+      {
+        "id": "yogurt",
+        "grams": 100
+      },
+      {
+        "id": "oliveoil",
+        "grams": 15
+      },
+      {
+        "id": "water",
+        "grams": 65
+      }
+    ],
+    "finalGrams": 800
+  },
+  {
+    "id": "recipe-ash-shole",
+    "name": "آش شلغم و عدس",
+    "aliases": [
+      "آش شلغم",
+      "آش شلغم و عدس"
+    ],
+    "nutrition": [
+      81.89,
+      3.535,
+      12.845,
+      2.039
+    ],
+    "units": {
+      "وعده": 300
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "شلغم پخته، عدس پخته، برنج سفید پخته، پیاز خام، اسفناج پخته، روغن زیتون، آب",
+    "source": "دستور مرجع آزمایشی · ash-shole",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "turnip",
+        "grams": 170
+      },
+      {
+        "id": "lentil",
+        "grams": 170
+      },
+      {
+        "id": "rice",
+        "grams": 100
+      },
+      {
+        "id": "onion",
+        "grams": 45
+      },
+      {
+        "id": "spinach",
+        "grams": 50
+      },
+      {
+        "id": "oliveoil",
+        "grams": 11
+      },
+      {
+        "id": "water",
+        "grams": 135
+      }
+    ],
+    "finalGrams": 600
+  },
+  {
+    "id": "recipe-ash-anar",
+    "name": "آش انار و لپه",
+    "aliases": [
+      "آش انار",
+      "اش انار"
+    ],
+    "nutrition": [
+      89.22,
+      2.852,
+      15.815,
+      1.924
+    ],
+    "units": {
+      "وعده": 355
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [],
+    "ingredients": "برنج سفید پخته، لپهٔ پخته، اسفناج پخته، آب انار بطری، دانهٔ انار، پیاز خام، نعناع تازه، روغن زیتون، آب",
+    "source": "دستور مرجع آزمایشی · ash-anar",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "rice",
+        "grams": 140
+      },
+      {
+        "id": "splitpea",
+        "grams": 125
+      },
+      {
+        "id": "spinach",
+        "grams": 130
+      },
+      {
+        "id": "pomegranatejuice",
+        "grams": 180
+      },
+      {
+        "id": "pomegranate",
+        "grams": 70
+      },
+      {
+        "id": "onion",
+        "grams": 45
+      },
+      {
+        "id": "mint",
+        "grams": 8
+      },
+      {
+        "id": "oliveoil",
+        "grams": 11
+      },
+      {
+        "id": "water",
+        "grams": 45
+      }
+    ],
+    "finalGrams": 710
+  },
+  {
+    "id": "recipe-ash-doogh",
+    "name": "آش دوغ با نخود و شوید",
+    "aliases": [
+      "آش دوغ",
+      "اش دوغ"
+    ],
+    "nutrition": [
+      85.488,
+      3.632,
+      11.737,
+      2.883
+    ],
+    "units": {
+      "وعده": 398
+    },
+    "tags": [
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "milk"
+    ],
+    "ingredients": "ماست ساده پرچرب، برنج سفید پخته، نخود پخته، شوید تازه، اسفناج پخته، سیر تازه، روغن زیتون، آب",
+    "source": "دستور مرجع آزمایشی · ash-doogh",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "yogurt",
+        "grams": 260
+      },
+      {
+        "id": "rice",
+        "grams": 125
+      },
+      {
+        "id": "chickpea",
+        "grams": 130
+      },
+      {
+        "id": "dill",
+        "grams": 40
+      },
+      {
+        "id": "spinach",
+        "grams": 95
+      },
+      {
+        "id": "garlic",
+        "grams": 12
+      },
+      {
+        "id": "oliveoil",
+        "grams": 10
+      },
+      {
+        "id": "water",
+        "grams": 160
+      }
+    ],
+    "finalGrams": 795
+  },
+  {
+    "id": "recipe-halim",
+    "name": "حلیم گندم و بره",
+    "aliases": [
+      "حلیم",
+      "هلیم",
+      "حلیم گوشت"
+    ],
+    "nutrition": [
+      98.756,
+      8.498,
+      8.74,
+      3.437
+    ],
+    "units": {
+      "وعده": 240
+    },
+    "tags": [
+      "breakfast",
+      "main"
+    ],
+    "known": true,
+    "allergens": [
+      "wheat"
+    ],
+    "ingredients": "بلغور گندم پخته، گوشت برهٔ برشته، روغن زیتون، دارچین، نمک خوراکی، آب",
+    "source": "دستور مرجع آزمایشی · halim",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "bulgur",
+        "grams": 330
+      },
+      {
+        "id": "lamb",
+        "grams": 180
+      },
+      {
+        "id": "oliveoil",
+        "grams": 10
+      },
+      {
+        "id": "cinnamon",
+        "grams": 2
+      },
+      {
+        "id": "salt",
+        "grams": 2
+      },
+      {
+        "id": "water",
+        "grams": 230
+      }
+    ],
+    "finalGrams": 720
+  },
+  {
+    "id": "recipe-shirberenj",
+    "name": "شیربرنج ساده",
+    "aliases": [
+      "شیر برنج",
+      "شیربرنج"
+    ],
+    "nutrition": [
+      86.723,
+      2.721,
+      14.316,
+      1.91
+    ],
+    "units": {
+      "وعده": 150
+    },
+    "tags": [
+      "breakfast",
+      "snack"
+    ],
+    "known": true,
+    "allergens": [
+      "milk"
+    ],
+    "ingredients": "برنج دانه‌کوتاه پخته، شیر کامل، هل آسیاب‌شده، آب",
+    "source": "دستور مرجع آزمایشی · shirberenj",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "shortrice",
+        "grams": 245
+      },
+      {
+        "id": "milk",
+        "grams": 340
+      },
+      {
+        "id": "cardamom",
+        "grams": 1
+      },
+      {
+        "id": "water",
+        "grams": 60
+      }
+    ],
+    "finalGrams": 610
+  },
+  {
+    "id": "recipe-fereni",
+    "name": "فرنی آرد برنج و شیر",
+    "aliases": [
+      "فرنی",
+      "فرنی شیر"
+    ],
+    "nutrition": [
+      114.984,
+      3.287,
+      18.997,
+      2.883
+    ],
+    "units": {
+      "وعده": 110
+    },
+    "tags": [
+      "breakfast",
+      "snack"
+    ],
+    "known": true,
+    "allergens": [
+      "milk"
+    ],
+    "ingredients": "آرد برنج، شیر کامل، شکر سفید، هل آسیاب‌شده، آب",
+    "source": "دستور مرجع آزمایشی · fereni",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "riceflour",
+        "grams": 48
+      },
+      {
+        "id": "milk",
+        "grams": 365
+      },
+      {
+        "id": "sugar",
+        "grams": 27
+      },
+      {
+        "id": "cardamom",
+        "grams": 1
+      },
+      {
+        "id": "water",
+        "grams": 32
+      }
+    ],
+    "finalGrams": 440
+  },
+  {
+    "id": "recipe-sholezard",
+    "name": "شله‌زرد زعفرانی با بادام",
+    "aliases": [
+      "شله زرد",
+      "شله زرد زعفرانی"
+    ],
+    "nutrition": [
+      166.794,
+      2.065,
+      35.821,
+      1.965
+    ],
+    "units": {
+      "وعده": 135
+    },
+    "tags": [
+      "snack"
+    ],
+    "known": true,
+    "allergens": [
+      "nuts"
+    ],
+    "ingredients": "برنج دانه‌کوتاه پخته، شکر سفید، بادام، زعفران، دارچین، آب",
+    "source": "دستور مرجع آزمایشی · sholezard",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "shortrice",
+        "grams": 285
+      },
+      {
+        "id": "sugar",
+        "grams": 105
+      },
+      {
+        "id": "almond",
+        "grams": 20
+      },
+      {
+        "id": "saffron",
+        "grams": 1
+      },
+      {
+        "id": "cinnamon",
+        "grams": 2
+      },
+      {
+        "id": "water",
+        "grams": 175
+      }
+    ],
+    "finalGrams": 540
+  },
+  {
+    "id": "recipe-halva",
+    "name": "حلوای آرد گندم",
+    "aliases": [
+      "حلوا",
+      "حلوای خانگی"
+    ],
+    "nutrition": [
+      402.217,
+      3.587,
+      54.062,
+      19.524
+    ],
+    "units": {
+      "وعده": 45
+    },
+    "tags": [],
+    "known": true,
+    "allergens": [
+      "wheat"
+    ],
+    "ingredients": "آرد سفید گندم، روغن زیتون، شکر سفید، هل آسیاب‌شده، زعفران، آب",
+    "source": "دستور مرجع آزمایشی · halva",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "wheatflour",
+        "grams": 160
+      },
+      {
+        "id": "oliveoil",
+        "grams": 90
+      },
+      {
+        "id": "sugar",
+        "grams": 130
+      },
+      {
+        "id": "cardamom",
+        "grams": 2
+      },
+      {
+        "id": "saffron",
+        "grams": 1
+      },
+      {
+        "id": "water",
+        "grams": 120
+      }
+    ],
+    "finalGrams": 470
+  },
+  {
+    "id": "recipe-ranginak",
+    "name": "رنگینک خرما و گردو",
+    "aliases": [
+      "رنگینک",
+      "رنگینک خرما"
+    ],
+    "nutrition": [
+      418.096,
+      5.354,
+      56.324,
+      21.698
+    ],
+    "units": {
+      "وعده": 55
+    },
+    "tags": [],
+    "known": true,
+    "allergens": [
+      "nuts",
+      "wheat"
+    ],
+    "ingredients": "خرمای دگلت نور، گردو، آرد سفید گندم، روغن زیتون، دارچین",
+    "source": "دستور مرجع آزمایشی · ranginak",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "date",
+        "grams": 175
+      },
+      {
+        "id": "walnut",
+        "grams": 45
+      },
+      {
+        "id": "wheatflour",
+        "grams": 65
+      },
+      {
+        "id": "oliveoil",
+        "grams": 42
+      },
+      {
+        "id": "cinnamon",
+        "grams": 2
+      }
+    ],
+    "finalGrams": 335
+  },
+  {
+    "id": "recipe-tahini-date",
+    "name": "خرما و ارده",
+    "aliases": [
+      "ارده خرما",
+      "ارده با خرما"
+    ],
+    "nutrition": [
+      410.882,
+      8.441,
+      52.861,
+      22.366
+    ],
+    "units": {
+      "وعده": 55
+    },
+    "tags": [
+      "breakfast",
+      "snack"
+    ],
+    "known": true,
+    "allergens": [
+      "sesame"
+    ],
+    "ingredients": "خرمای دگلت نور، اردهٔ کنجد",
+    "source": "دستور مرجع آزمایشی · tahini-date",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "date",
+        "grams": 100
+      },
+      {
+        "id": "tahini",
+        "grams": 70
+      }
+    ],
+    "finalGrams": 170
+  },
+  {
+    "id": "recipe-ardeh-honey",
+    "name": "نان و ارده و عسل",
+    "aliases": [
+      "نان ارده عسل",
+      "ارده عسل"
+    ],
+    "nutrition": [
+      366.793,
+      10.239,
+      50.392,
+      16.637
+    ],
+    "units": {
+      "وعده": 95
+    },
+    "tags": [
+      "breakfast"
+    ],
+    "known": true,
+    "allergens": [
+      "wheat",
+      "sesame"
+    ],
+    "ingredients": "نان تخت سبوس‌دار، اردهٔ کنجد، عسل",
+    "source": "دستور مرجع آزمایشی · ardeh-honey",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "flatbread",
+        "grams": 100
+      },
+      {
+        "id": "tahini",
+        "grams": 55
+      },
+      {
+        "id": "honey",
+        "grams": 33
+      }
+    ],
+    "finalGrams": 188
+  },
+  {
+    "id": "recipe-ajil",
+    "name": "آجیل با کشمش و تخمه کدو",
+    "aliases": [
+      "آجیل",
+      "آجیل شیرین"
+    ],
+    "nutrition": [
+      529.8,
+      18.762,
+      29.637,
+      41.894
+    ],
+    "units": {
+      "وعده": 30
+    },
+    "tags": [
+      "snack"
+    ],
+    "known": true,
+    "allergens": [
+      "nuts"
+    ],
+    "ingredients": "پسته خام، مغز تخمهٔ کدو، بادام، فندق خام، کشمش تیره",
+    "source": "دستور مرجع آزمایشی · ajil",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "pistachio",
+        "grams": 45
+      },
+      {
+        "id": "pumpkinseed",
+        "grams": 45
+      },
+      {
+        "id": "almond",
+        "grams": 40
+      },
+      {
+        "id": "hazelnut",
+        "grams": 35
+      },
+      {
+        "id": "raisins",
+        "grams": 35
+      }
+    ],
+    "finalGrams": 200
+  },
+  {
+    "id": "recipe-torshi",
+    "name": "ترشی سادهٔ مخلوط با آب‌لیمو",
+    "aliases": [
+      "ترشی مخلوط لیمویی",
+      "سبزیجات لیمویی"
+    ],
+    "nutrition": [
+      26.18,
+      1.133,
+      6.039,
+      0.268
+    ],
+    "units": {
+      "وعده": 40
+    },
+    "tags": [],
+    "known": true,
+    "allergens": [],
+    "ingredients": "گل‌کلم پخته، هویج پخته، خیار با پوست، سیر تازه، آب لیموی تازه، نمک خوراکی",
+    "source": "دستور مرجع آزمایشی · torshi",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "cauliflower",
+        "grams": 150
+      },
+      {
+        "id": "carrot",
+        "grams": 95
+      },
+      {
+        "id": "cucumber",
+        "grams": 100
+      },
+      {
+        "id": "garlic",
+        "grams": 12
+      },
+      {
+        "id": "lemon",
+        "grams": 90
+      },
+      {
+        "id": "salt",
+        "grams": 13
+      }
+    ],
+    "finalGrams": 460
+  },
+  {
+    "id": "recipe-zeytoon",
+    "name": "زیتون پرورده با گردو و انار",
+    "aliases": [
+      "زیتون پرورده"
+    ],
+    "nutrition": [
+      208.657,
+      3.676,
+      10.156,
+      18.898
+    ],
+    "units": {
+      "وعده": 45
+    },
+    "tags": [],
+    "known": true,
+    "allergens": [
+      "nuts"
+    ],
+    "ingredients": "زیتون سبز شور، گردو، دانهٔ انار، آب انار بطری، نعناع تازه، سیر تازه",
+    "source": "دستور مرجع آزمایشی · zeytoon",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "olive",
+        "grams": 170
+      },
+      {
+        "id": "walnut",
+        "grams": 60
+      },
+      {
+        "id": "pomegranate",
+        "grams": 65
+      },
+      {
+        "id": "pomegranatejuice",
+        "grams": 38
+      },
+      {
+        "id": "mint",
+        "grams": 8
+      },
+      {
+        "id": "garlic",
+        "grams": 9
+      }
+    ],
+    "finalGrams": 350
+  },
+  {
+    "id": "recipe-borani",
+    "name": "بورانی اسفناج با ماست",
+    "aliases": [
+      "بورانی اسفناج",
+      "بورانی"
+    ],
+    "nutrition": [
+      89.163,
+      4.155,
+      5.833,
+      6.23
+    ],
+    "units": {
+      "وعده": 120
+    },
+    "tags": [
+      "snack"
+    ],
+    "known": true,
+    "allergens": [
+      "milk",
+      "nuts"
+    ],
+    "ingredients": "اسفناج پخته، ماست ساده پرچرب، سیر تازه، گردو، نمک خوراکی",
+    "source": "دستور مرجع آزمایشی · borani",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "spinach",
+        "grams": 150
+      },
+      {
+        "id": "yogurt",
+        "grams": 165
+      },
+      {
+        "id": "garlic",
+        "grams": 12
+      },
+      {
+        "id": "walnut",
+        "grams": 25
+      },
+      {
+        "id": "salt",
+        "grams": 3
+      }
+    ],
+    "finalGrams": 355
+  },
+  {
+    "id": "recipe-borani-laboo",
+    "name": "بورانی لبو با ماست",
+    "aliases": [
+      "بورانی لبو",
+      "ماست و لبو"
+    ],
+    "nutrition": [
+      50.693,
+      2.527,
+      7.181,
+      1.645
+    ],
+    "units": {
+      "وعده": 115
+    },
+    "tags": [
+      "snack"
+    ],
+    "known": true,
+    "allergens": [
+      "milk"
+    ],
+    "ingredients": "چغندر پخته، ماست ساده پرچرب، آب لیموی تازه، شوید تازه، نمک خوراکی",
+    "source": "دستور مرجع آزمایشی · borani-laboo",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "beets",
+        "grams": 155
+      },
+      {
+        "id": "yogurt",
+        "grams": 160
+      },
+      {
+        "id": "lemon",
+        "grams": 12
+      },
+      {
+        "id": "dill",
+        "grams": 15
+      },
+      {
+        "id": "salt",
+        "grams": 3
+      }
+    ],
+    "finalGrams": 345
+  },
+  {
+    "id": "recipe-bread-sangak",
+    "name": "نان سنگک ساده، دستور مرجع",
+    "aliases": [
+      "سنگک",
+      "نان سنگک"
+    ],
+    "nutrition": [
+      250.411,
+      10.034,
+      52.704,
+      1.898
+    ],
+    "units": {
+      "وعده": 60
+    },
+    "tags": [
+      "breakfast"
+    ],
+    "known": true,
+    "allergens": [
+      "wheat"
+    ],
+    "ingredients": "آرد کامل گندم، خمیرمایهٔ خشک، نمک خوراکی، آب",
+    "source": "دستور مرجع آزمایشی · bread-sangak",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "wholeflour",
+        "grams": 265
+      },
+      {
+        "id": "yeast",
+        "grams": 4
+      },
+      {
+        "id": "salt",
+        "grams": 4
+      },
+      {
+        "id": "water",
+        "grams": 175
+      }
+    ],
+    "finalGrams": 365
+  },
+  {
+    "id": "recipe-bread-barbari",
+    "name": "نان بربری ساده، دستور مرجع",
+    "aliases": [
+      "بربری",
+      "نان بربری"
+    ],
+    "nutrition": [
+      265.924,
+      7.863,
+      55.477,
+      0.784
+    ],
+    "units": {
+      "وعده": 60
+    },
+    "tags": [
+      "breakfast"
+    ],
+    "known": true,
+    "allergens": [
+      "wheat"
+    ],
+    "ingredients": "آرد سفید گندم، خمیرمایهٔ خشک، نمک خوراکی، آب",
+    "source": "دستور مرجع آزمایشی · bread-barbari",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "wheatflour",
+        "grams": 285
+      },
+      {
+        "id": "yeast",
+        "grams": 4
+      },
+      {
+        "id": "salt",
+        "grams": 4
+      },
+      {
+        "id": "water",
+        "grams": 185
+      }
+    ],
+    "finalGrams": 395
+  },
+  {
+    "id": "recipe-bread-lavash",
+    "name": "نان لواش بدون مخمر، دستور مرجع",
+    "aliases": [
+      "لواش",
+      "نان لواش"
+    ],
+    "nutrition": [
+      283.111,
+      8.034,
+      59.352,
+      0.762
+    ],
+    "units": {
+      "وعده": 30
+    },
+    "tags": [
+      "breakfast"
+    ],
+    "known": true,
+    "allergens": [
+      "wheat"
+    ],
+    "ingredients": "آرد سفید گندم، نمک خوراکی، آب",
+    "source": "دستور مرجع آزمایشی · bread-lavash",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "wheatflour",
+        "grams": 245
+      },
+      {
+        "id": "salt",
+        "grams": 4
+      },
+      {
+        "id": "water",
+        "grams": 139
+      }
+    ],
+    "finalGrams": 315
+  },
+  {
+    "id": "recipe-bread-taftoon",
+    "name": "نان تافتون ساده، دستور مرجع",
+    "aliases": [
+      "تافتون",
+      "نان تافتون"
+    ],
+    "nutrition": [
+      283.353,
+      8.869,
+      59.176,
+      1.047
+    ],
+    "units": {
+      "وعده": 45
+    },
+    "tags": [
+      "breakfast"
+    ],
+    "known": true,
+    "allergens": [
+      "wheat"
+    ],
+    "ingredients": "آرد سفید گندم، آرد کامل گندم، خمیرمایهٔ خشک، نمک خوراکی، آب",
+    "source": "دستور مرجع آزمایشی · bread-taftoon",
+    "derived": true,
+    "recipe": [
+      {
+        "id": "wheatflour",
+        "grams": 220
+      },
+      {
+        "id": "wholeflour",
+        "grams": 44
+      },
+      {
+        "id": "yeast",
+        "grams": 4
+      },
+      {
+        "id": "salt",
+        "grams": 4
+      },
+      {
+        "id": "water",
+        "grams": 155
+      }
+    ],
+    "finalGrams": 340
+  }
+]

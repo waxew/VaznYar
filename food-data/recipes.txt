@@ -1,0 +1,78 @@
+adaspolo|عدس‌پلو|عدس پلو|main|565|rice:330 lentil:170 onion:50 oliveoil:15
+ghorme|خورش سبزی با برنج|قورمه سبزی،قرمه سبزی،خورشت سبزی|main|710|rice:270 beef:105 kidney:100 spinach:110 parsley:35 coriander:35 onion:40 oliveoil:15
+kuku|کوکو سبزی با نان|کوکو سبزی،کوکوسبزی|main|445|egg:200 parsley:45 coriander:45 dill:25 leek:45 oliveoil:15 flatbread:70
+ash|آش حبوبات و رشتهٔ گندمی|آش رشته،آش،اش رشته|main|730|chickpea:105 whitebean:100 lentil:100 spinach:105 leek:70 pasta:130 onion:45 oliveoil:15 water:60
+adasi|عدسی با نان|عدسی،خوراک عدس|breakfast main|390|lentil:205 onion:45 potato:55 oliveoil:10 flatbread:55 water:20
+barleysoup|سوپ جو و مرغ|سوپ جو،سوپ مرغ|main|675|barley:220 chicken:155 carrot:95 onion:45 oliveoil:10 water:150
+lubiapolo|لوبیاپلو با گوشت|لوبیا پلو،لوبیاپلو|main|590|rice:295 beef:135 greenbean:110 tomato:40 oliveoil:10
+estamboli|دمی گوجه با سیب‌زمینی|استانبولی پلو،دمی گوجه،استامبولی|main|540|rice:285 potato:100 tomato:95 onion:45 oliveoil:15
+joojeh|جوجه با برنج و گوجه|جوجه کباب،چلو جوجه|main|555|rice:300 chicken:155 tomato:75 oliveoil:15 lemon:10
+kabob|گوشت کبابی با برنج و گوجه|چلو کباب،چلوکباب،کباب تابه ای|main|555|rice:290 beef:155 tomato:75 onion:25 oliveoil:10
+mirza|خوراک بادمجان و تخم‌مرغ با نان|میرزا قاسمی،میرزاقاسمی|main|465|eggplant:170 tomato:100 egg:100 flatbread:80 oliveoil:15
+kookoo|کوکو سیب‌زمینی با نان|کوکو سیب زمینی،کتلت سیب زمینی|main|440|potato:225 egg:125 onion:30 oliveoil:15 flatbread:45
+omlet|املت گوجه با نان|املت،املت گوجه،نیمرو گوجه|breakfast main|350|egg:120 tomato:140 oliveoil:15 flatbread:75
+nanopanir|نان و پنیر و گردو|نان پنیر گردو،نان و پنیر|breakfast|215|flatbread:85 feta:60 walnut:25 cucumber:45
+eggbread|نان و تخم‌مرغ آب‌پز|نان تخم مرغ،صبحانه تخم مرغ|breakfast|255|flatbread:90 egg:115 tomato:50
+yogurtfruit|ماست و موز و بادام|ماست موز،ماست میوه ای|breakfast snack|260|yogurt:160 banana:75 almond:25
+appleyogurt|ماست و سیب و گردو|ماست سیب،میان وعده سیب|breakfast snack|230|yogurt:130 apple:75 walnut:25
+datesmilk|شیر و خرما و بادام|شیر خرما،خرما با شیر|breakfast snack|285|milk:215 date:45 almond:25
+oatbowl|جو دوسر با شیر و موز|اوتمیل،حریره جو دوسر|breakfast|340|oat:55 milk:190 banana:95
+yogcuc|ماست و خیار با گردو|ماست خیار|breakfast snack|270|yogurt:145 cucumber:80 walnut:30 dill:15
+shirazi|سالاد شیرازی با نخود|سالاد شیرازی،سالاد نخود|main snack|295|chickpea:100 cucumber:70 tomato:70 onion:25 lemon:15 oliveoil:15
+olivieh|سالاد الویهٔ مرغ و ماست|سالاد الویه،الویه|main|475|chicken:120 potato:150 egg:70 yogurt:70 cucumber:50 oliveoil:15
+tunarice|تن ماهی و کته|تن و برنج،برنج با تن ماهی|main|485|rice:285 tuna:135 tomato:50 oliveoil:15
+casserole|خوراک لوبیا و سیب‌زمینی|خوراک لوبیا،خوراک لوبیا سفید|main|515|whitebean:215 potato:120 tomato:100 onion:55 oliveoil:15 water:10
+chickrice|نخودپلو با سبزیجات|نخود پلو،برنج و نخود|main|505|rice:245 chickpea:125 carrot:75 onion:45 oliveoil:15
+zucchini|خوراک کدو و مرغ با بلغور|خوراک کدو،کدو و مرغ|main|525|zucchini:140 chicken:130 bulgur:175 carrot:65 oliveoil:15
+spinachegg|تخم‌مرغ و اسفناج با نان|املت اسفناج،اسفناج و تخم مرغ|breakfast main|340|egg:135 spinach:105 flatbread:85 oliveoil:15
+homemadedough|ماست رقیق با شوید|دوغ خانگی،دوغ ماست|snack|310|yogurt:170 water:135 dill:5
+abgoosht|آبگوشت بره و نخود|دیزی،آبگوشت|main|660|lamb:140 chickpea:110 whitebean:85 potato:140 onion:50 tomatopaste:20 water:115
+fishrice|قزل‌آلا با شویدپلو|ماهی و برنج،سبزی پلو با ماهی|main|505|rice:280 trout:180 dill:25 oliveoil:10 lemon:10
+masteherbs|ماست و سبزی|ماست ونعناع،ماست نعنا|snack|245|yogurt:205 cucumber:35 mint:5
+breakfastfruit|خرما و سیب و گردو|صبحانه سیب و خرما|breakfast snack|205|apple:125 date:40 walnut:40
+gheymeh|خورش قیمه با لپه و برنج|قیمه،چلو قیمه،خورشت قیمه|main|700|rice:290 beef:120 splitpea:100 potato:90 onion:45 tomatopaste:25 oliveoil:15 turmeric:2 water:35
+gheymehbademjan|قیمه بادمجان با برنج|قیمه بادمجان،خورشت قیمه بادمجان|main|715|rice:280 beef:115 splitpea:90 eggplant:145 onion:40 tomatopaste:25 oliveoil:18 turmeric:2 water:30
+fesenjan|فسنجان مرغ با برنج|فسنجان،فسنجون،خورشت فسنجان|main|650|rice:280 thigh:150 walnut:65 pomegranatejuice:100 onion:40 oliveoil:10 water:40
+karafs|خورش کرفس و گوشت با برنج|خورشت کرفس،کرفس پلو|main|680|rice:280 lamb:120 celery:150 parsley:45 mint:10 onion:45 lemon:15 oliveoil:15 water:40
+bamieh|خورش بامیه و گوشت با برنج|خورشت بامیه،خورش بامیه|main|660|rice:270 beef:105 okra:150 tomato:70 onion:40 tomatopaste:20 oliveoil:12 turmeric:2 water:35
+aloo|خورش مرغ و آلو با برنج|خورش آلو،مرغ و آلو|main|665|rice:270 thigh:155 prunes:55 carrot:95 onion:40 oliveoil:15 turmeric:2 water:45
+alooesfenaj|خورش آلو و اسفناج با برنج|آلو اسفناج،خورشت آلو اسفناج|main|650|rice:275 lamb:105 spinach:140 prunes:50 onion:45 oliveoil:12 water:40
+havijpolo|هویج‌پلو با مرغ|هویج پلو،هویچ پلو|main|625|rice:290 thigh:135 carrot:135 raisins:30 onion:40 oliveoil:15 saffron:1
+adaspolo-raisins|عدس‌پلو با کشمش و گوشت|عدس پلو کشمش،عدس پلو با گوشت|main|640|rice:280 lentil:150 beef:100 raisins:40 onion:60 oliveoil:15 cinnamon:1
+kalam|کلم‌پلو با گوشت و سبزی|کلم پلو،کلم پلو شیرازی|main|650|rice:285 beef:125 cabbage:145 parsley:35 dill:25 onion:35 oliveoil:15 turmeric:2
+tahtchin|ته‌چین مرغ و ماست|ته چین مرغ،تهچین مرغ|main|620|rice:300 thigh:150 yogurt:125 egg:60 oliveoil:15 saffron:1
+baghalipolo|شویدپلو با نخودفرنگی و بره|نخود فرنگی پلو|main|605|rice:280 greenpea:125 lamb:140 dill:30 oliveoil:15 onion:35
+meigoo|میگوپلو با سبزی و تمرهندی|میگو پلو،پلو میگو|main|610|rice:285 shrimp:160 coriander:45 onion:50 garlic:12 tamarind:26 tomatopaste:18 oliveoil:14
+ghalieh|قلیه ماهی با برنج|قلیه ماهی،قلیه ماهی جنوبی|main|620|rice:265 carp:145 coriander:75 parsley:25 tamarind:30 garlic:14 onion:50 oliveoil:14 turmeric:2 water:40
+kufteh|کوفتهٔ گوشت و لپه|کوفته تبریزی،کوفته برنجی|main|670|beef:175 rice:140 splitpea:100 egg:55 plum:55 parsley:35 onion:45 tomatopaste:25 oliveoil:10 water:60
+doplaza|دوپیازهٔ سیب‌زمینی با نان|دوپیازه آلو،دو پیازه شیرازی|main|450|potato:235 onion:80 flatbread:90 oliveoil:15 turmeric:2 tomato:45
+yatimcheh|خوراک بادمجان و گوجه با نان|یتیمچه،یتیمچه بادمجان|main|530|eggplant:180 tomato:115 potato:95 onion:55 flatbread:80 oliveoil:15
+kashk-bademjan-style|بادمجان و گردو با ماست و نان|بادمجان و ماست،خوراک بادمجان با گردو|main|495|eggplant:195 yogurt:90 walnut:35 flatbread:90 onion:55 mint:7 garlic:8 oliveoil:15
+nargesi|نرگسی اسفناج با نان|نرگسی،نرگسی اسفناج|breakfast main|425|spinach:170 egg:115 onion:45 flatbread:80 garlic:6 oliveoil:12
+kotlet|کتلت گوشت و سیب‌زمینی با نان|کتلت گوشت،شامی کتلت|main|545|beef:155 potato:180 egg:65 onion:45 flatbread:85 oliveoil:18 turmeric:2
+shami|شامی لپه با نان و گوجه|شامی لپه،شامی پوک|main|525|beef:125 splitpea:140 egg:65 onion:45 tomato:55 flatbread:85 oliveoil:14
+kotlet-morgh|کتلت مرغ و هویج با نان|کتلت مرغ،شامی مرغ|main|520|chicken:155 potato:130 carrot:85 egg:50 onion:40 flatbread:65 oliveoil:14
+falafel|فلافل نخود با نان و سبزی|فلافل،فلافل نخود|main|505|chickpea:230 onion:55 parsley:25 garlic:10 cumin:2 oliveoil:24 flatbread:90 lettuce:35 pickle:30
+sambouseh|سمبوسهٔ سیب‌زمینی|سمبوسه،سمبوسه سیب زمینی|main|525|potato:240 wheatflour:95 onion:65 parsley:35 oliveoil:27 cumin:2 salt:3 water:80
+ash-jow|آش جو با حبوبات|آش جو،اش جو|main|730|barley:220 kidney:90 chickpea:85 lentil:85 spinach:95 onion:45 mint:8 oliveoil:10 water:140
+ash-reshteh-yogurt|آش رشته با رویهٔ ماست و نعناع|آش رشته با ماست،آش رشته ماستی|main|800|chickpea:100 whitebean:90 lentil:95 spinach:105 leek:70 pasta:130 onion:45 mint:8 yogurt:100 oliveoil:15 water:65
+ash-shole|آش شلغم و عدس|آش شلغم،آش شلغم و عدس|main|600|turnip:170 lentil:170 rice:100 onion:45 spinach:50 oliveoil:11 water:135
+ash-anar|آش انار و لپه|آش انار،اش انار|main|710|rice:140 splitpea:125 spinach:130 pomegranatejuice:180 pomegranate:70 onion:45 mint:8 oliveoil:11 water:45
+ash-doogh|آش دوغ با نخود و شوید|آش دوغ،اش دوغ|main|795|yogurt:260 rice:125 chickpea:130 dill:40 spinach:95 garlic:12 oliveoil:10 water:160
+halim|حلیم گندم و بره|حلیم،هلیم،حلیم گوشت|breakfast main|720|bulgur:330 lamb:180 oliveoil:10 cinnamon:2 salt:2 water:230|240
+shirberenj|شیربرنج ساده|شیر برنج،شیربرنج|breakfast snack|610|shortrice:245 milk:340 cardamom:1 water:60|150
+fereni|فرنی آرد برنج و شیر|فرنی،فرنی شیر|breakfast snack|440|riceflour:48 milk:365 sugar:27 cardamom:1 water:32|110
+sholezard|شله‌زرد زعفرانی با بادام|شله زرد،شله زرد زعفرانی|snack|540|shortrice:285 sugar:105 almond:20 saffron:1 cinnamon:2 water:175|135
+halva|حلوای آرد گندم|حلوا،حلوای خانگی||470|wheatflour:160 oliveoil:90 sugar:130 cardamom:2 saffron:1 water:120|45
+ranginak|رنگینک خرما و گردو|رنگینک،رنگینک خرما||335|date:175 walnut:45 wheatflour:65 oliveoil:42 cinnamon:2|55
+tahini-date|خرما و ارده|ارده خرما،ارده با خرما|breakfast snack|170|date:100 tahini:70|55
+ardeh-honey|نان و ارده و عسل|نان ارده عسل،ارده عسل|breakfast|188|flatbread:100 tahini:55 honey:33|95
+ajil|آجیل با کشمش و تخمه کدو|آجیل،آجیل شیرین|snack|200|pistachio:45 pumpkinseed:45 almond:40 hazelnut:35 raisins:35|30
+torshi|ترشی سادهٔ مخلوط با آب‌لیمو|ترشی مخلوط لیمویی،سبزیجات لیمویی||460|cauliflower:150 carrot:95 cucumber:100 garlic:12 lemon:90 salt:13|40
+zeytoon|زیتون پرورده با گردو و انار|زیتون پرورده||350|olive:170 walnut:60 pomegranate:65 pomegranatejuice:38 mint:8 garlic:9|45
+borani|بورانی اسفناج با ماست|بورانی اسفناج،بورانی|snack|355|spinach:150 yogurt:165 garlic:12 walnut:25 salt:3|120
+borani-laboo|بورانی لبو با ماست|بورانی لبو،ماست و لبو|snack|345|beets:155 yogurt:160 lemon:12 dill:15 salt:3|115
+bread-sangak|نان سنگک ساده، دستور مرجع|سنگک،نان سنگک|breakfast|365|wholeflour:265 yeast:4 salt:4 water:175|60
+bread-barbari|نان بربری ساده، دستور مرجع|بربری،نان بربری|breakfast|395|wheatflour:285 yeast:4 salt:4 water:185|60
+bread-lavash|نان لواش بدون مخمر، دستور مرجع|لواش،نان لواش|breakfast|315|wheatflour:245 salt:4 water:139|30
+bread-taftoon|نان تافتون ساده، دستور مرجع|تافتون،نان تافتون|breakfast|340|wheatflour:220 wholeflour:44 yeast:4 salt:4 water:155|45
